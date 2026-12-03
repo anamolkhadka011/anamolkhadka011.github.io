@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anamol Khadka</title>
+  <meta name="description" content="Senior Software Engineer: Java Microservices, Data Platforms, Generative AI">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__name" href="#top">Anamol Khadka</a>
+      <nav aria-label="Sections">
+        <ul class="nav__links">
+          <li><a href="#work">Selected work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="name">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1 id="name">Anamol Khadka</h1>
+          <p class="lead hero__role">Senior Software Engineer: Java Microservices, Data Platforms, Generative AI</p>
+          <p class="hero__meta"><span class="hero__place">St. Louis, MO</span> <a href="mailto:anamolkhadka87@gmail.com">anamolkhadka87@gmail.com</a> · <a href="https://www.linkedin.com/in/anamol-khadka" rel="noopener">linkedin.com/in/anamol-khadka</a></p>
+          <div class="actions">
+            <a class="btn btn--primary" href="mailto:anamolkhadka87@gmail.com">Email</a>
+            <a class="btn btn--secondary" href="Anamol-Khadka-Resume.pdf">Résumé</a>
+          </div>
+        </div>
+        <div class="figure hero__figure" data-figure="terminal"></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="intro" aria-labelledby="intro-h">
+      <div class="container split">
+        <h2 id="intro-h">Intro</h2>
+        <p class="lead">Java and data platform engineer with 7+ years modernizing Java systems in financial services and healthcare, including 2+ years leading technical design. I’ve led legacy Java migrations to Spring Boot microservices on Kubernetes, designed Kafka event-driven pipelines, and shipped a production LangGraph RAG agent. I bring HIPAA and PCI DSS compliance, performance engineering, and hands-on leadership of AI-assisted development.</p>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-h">
+      <div class="container">
+        <h2 id="work-h" class="section__head">Selected work</h2>
+
+        <article class="case reveal" aria-labelledby="case-1">
+          <div class="case__text">
+            <h3 id="case-1">Production incident triage agent</h3>
+            <p class="subtitle">Edward Jones</p>
+            <p>An agentic workflow built in LangGraph, with RAG over Snowflake Cortex, that auto-triages incidents. Supporting LLM classification pipelines built with LangChain and AWS Bedrock.</p>
+            <ul class="results">
+              <li>Routes ~85% of tickets to the correct team</li>
+              <li>Cut mean triage time ~40%</li>
+            </ul>
+            <p class="stack">Stack: LangGraph · LangChain · Snowflake Cortex · AWS Bedrock · Python</p>
+          </div>
+          <div class="figure case__figure" data-figure="hub"></div>
+        </article>
+
+        <article class="case reveal" aria-labelledby="case-2">
+          <div class="case__text">
+            <h3 id="case-2">Java 8 monolith to Java 17 microservices</h3>
+            <p class="subtitle">Edward Jones</p>
+            <p>Led migration of 12 legacy Java 8 monolith modules to Java 17 Spring Boot microservices on Docker and Kubernetes. Provisioned AWS EKS with Terraform and deployed through Jenkins pipelines with SonarQube quality gates.</p>
+            <ul class="results">
+              <li>Releases moved from monthly to weekly</li>
+              <li>Production incidents reduced ~30%</li>
+            </ul>
+            <p class="stack">Stack: Java 17 · Spring Boot · Docker · Kubernetes · AWS EKS · Terraform · Jenkins</p>
+          </div>
+          <div class="figure case__figure" data-figure="rebuild"></div>
+        </article>
+
+        <article class="case reveal" aria-labelledby="case-3">
+          <div class="case__text">
+            <h3 id="case-3">Batch to near-real-time with Kafka</h3>
+            <p class="subtitle">Edward Jones</p>
+            <p>Designed an event-driven architecture with Apache Kafka and Kafka Streams that aggregates account activity events and publishes updates to downstream services.</p>
+            <ul class="results">
+              <li>Replaced batch-based data syncs with near-real-time updates for advisor-facing views</li>
+            </ul>
+            <p class="stack">Stack: Apache Kafka · Kafka Streams · Spring Boot</p>
+          </div>
+          <div class="figure case__figure" data-figure="relay"></div>
+        </article>
+
+        <article class="case reveal" aria-labelledby="case-4">
+          <div class="case__text">
+            <h3 id="case-4">Governed analytics on Snowflake</h3>
+            <p class="subtitle">Edward Jones</p>
+            <p>Delivered Python, SQL, and dbt pipelines on Snowflake, orchestrated by Apache Airflow.</p>
+            <ul class="results">
+              <li>25+ governed dimensional models and Sigma dashboards</li>
+              <li>Replaced 15 manual reports</li>
+              <li>Cut Snowflake compute cost ~25% with incremental models</li>
+            </ul>
+            <p class="stack">Stack: Snowflake · dbt · Airflow · Python · SQL · Sigma</p>
+          </div>
+          <div class="figure case__figure" data-figure="plot"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section band" id="experience" aria-labelledby="exp-h">
+      <div class="container">
+        <h2 id="exp-h" class="section__head">Experience</h2>
+
+        <article class="role reveal">
+          <div class="role__head">
+            <h3>Senior Software Engineer, Java &amp; Data Platforms</h3>
+            <p class="subtitle">Edward Jones</p>
+            <p class="role__meta"><span>St. Louis, MO</span> <span>February 2024 – Present</span></p>
+          </div>
+          <ul class="role__list">
+            <li>Led technical design for account servicing microservices and analytics workstreams across a 7-engineer team; mentored 3 junior engineers through code reviews and design coaching.</li>
+            <li>Built REST APIs with Spring Data JPA and Hibernate, exposed through Apigee, and Angular components (TypeScript, RxJS) powering account views used by thousands of financial advisors.</li>
+            <li>Reduced p95 API latency from ~800 ms to ~300 ms by profiling services with JProfiler, Java Flight Recorder, and Dynatrace.</li>
+            <li>Led adoption of GitHub Copilot and Claude Code across 20+ engineers, defining responsible-AI guidelines and review standards that validate AI output for correctness and security.</li>
+          </ul>
+        </article>
+
+        <article class="role reveal">
+          <div class="role__head">
+            <h3>Software Engineer, Java &amp; Data</h3>
+            <p class="subtitle">Cigna / Evernorth Health Services</p>
+            <p class="role__meta"><span>St. Louis, MO</span> <span>September 2021 – January 2024</span></p>
+          </div>
+          <ul class="role__list">
+            <li>Modernized eligibility and claims applications by migrating 40+ JSP screens to Angular and Java 11 Spring Boot services.</li>
+            <li>Migrated on-premises Oracle reporting data to Snowflake, retiring 30+ legacy reports and cutting report query time ~60%.</li>
+            <li>Reduced nightly eligibility processing from ~6 hours to ~2 hours by parallelizing file ingestion with Java ExecutorService across 5M+ member records.</li>
+            <li>Orchestrated nightly ETL in Apache Airflow, raising on-time load completion to 99%.</li>
+            <li>Protected PHI to HIPAA standards through column-level masking, role-based access controls, audit logging, and restricted logs, with zero findings in internal compliance reviews.</li>
+            <li>Raised unit test coverage from ~45% to 80%+ with JUnit, Mockito, Cucumber, and pytest.</li>
+          </ul>
+        </article>
+
+        <article class="role reveal">
+          <div class="role__head">
+            <h3>Java Developer</h3>
+            <p class="subtitle">Mastercard</p>
+            <p class="role__meta"><span>O’Fallon, MO</span> <span>July 2019 – August 2021</span></p>
+          </div>
+          <ul class="role__list">
+            <li>Migrated 8 legacy EJB modules to Java 8 and Spring MVC services for payment workflows, reducing defects ~25%.</li>
+            <li>Implemented JMS-based messaging between payment services so downstream failures no longer blocked payment processing.</li>
+            <li>Built multithreaded, thread-safe reconciliation components, cutting batch runtime ~50%.</li>
+            <li>Automated daily transaction extracts and reconciliation reports, eliminating ~10 hours/week of manual spreadsheet checks.</li>
+            <li>Enforced PCI DSS controls for payment data, including restricted logging and controlled access to sensitive fields.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="skills" aria-labelledby="skills-h">
+      <div class="container split">
+        <h2 id="skills-h">Skills</h2>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Java (8, 11, 17), Python, SQL, TypeScript</dd></div>
+          <div><dt>Backend</dt><dd>Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs, Microservices, OAuth 2.0</dd></div>
+          <div><dt>Generative AI</dt><dd>LangChain, LangGraph, AWS Bedrock, Snowflake Cortex, RAG, Agentic Workflows, GitHub Copilot, Claude Code</dd></div>
+          <div><dt>Streaming</dt><dd>Apache Kafka, Kafka Streams, AWS SQS, JMS, Event-Driven Architecture</dd></div>
+          <div><dt>Data</dt><dd>Snowflake, Snowpark, dbt, Apache Airflow, Dimensional Modeling, Sigma, Tableau</dd></div>
+          <div><dt>Cloud &amp; DevOps</dt><dd>AWS (EC2, EKS, S3, RDS), Docker, Kubernetes, Terraform, Apigee, Jenkins, GitHub Actions</dd></div>
+          <div><dt>Databases</dt><dd>PostgreSQL, Oracle, SQL Server, MySQL, Redis</dd></div>
+          <div><dt>Observability</dt><dd>JProfiler, Java Flight Recorder, Dynatrace, Splunk, CloudWatch</dd></div>
+          <div><dt>Testing</dt><dd>JUnit 5, Mockito, Cucumber, pytest, SonarQube, dbt Tests, Great Expectations</dd></div>
+          <div><dt>Compliance</dt><dd>HIPAA, PCI DSS</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section reveal" id="education" aria-labelledby="edu-h">
+      <div class="container split">
+        <h2 id="edu-h">Education</h2>
+        <div>
+          <h3 class="edu__title">Master’s Degree, Information Technology Management</h3>
+          <p class="subtitle">Webster University, St. Louis, MO</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contact" aria-labelledby="contact-h">
+      <div class="container">
+        <h2 id="contact-h" class="section__head">Contact</h2>
+        <div class="contact">
+          <ul class="contact__links">
+            <li><a href="mailto:anamolkhadka87@gmail.com">Email</a> <span class="contact__value">anamolkhadka87@gmail.com</span></li>
+            <li><a href="https://www.linkedin.com/in/anamol-khadka" rel="noopener">LinkedIn</a> <span class="contact__value">linkedin.com/in/anamol-khadka</span></li>
+            <li><a href="Anamol-Khadka-Resume.pdf">Résumé (PDF: Anamol-Khadka-Resume.pdf)</a></li>
+          </ul>
+
+          <form class="form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="e3f691fd-1ec8-4787-be22-60136acec368">
+            <input type="hidden" name="subject" value="Portfolio contact form">
+            <div class="form__trap" aria-hidden="true">
+              <label for="botcheck">Leave this empty</label>
+              <input type="checkbox" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" rows="6" required></textarea>
+            </div>
+            <div class="form__foot">
+              <button class="btn btn--primary" type="submit">Send</button>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__mast">Anamol Khadka</p>
+      <p class="footer__meta"><a href="mailto:anamolkhadka87@gmail.com">anamolkhadka87@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { terminal, hub, rebuild, relay, plot } from "https://cdn.jsdelivr.net/npm/@lucasmarkes/hairline@0.5.1/dist/index.js";
+
+    const makers = { terminal, hub, rebuild, relay, plot };
+    const dark = matchMedia("(prefers-color-scheme: dark)");
+    const theme = () => (dark.matches ? "dark" : "light");
+    const figures = [];
+
+    document.querySelectorAll("[data-figure]").forEach((el) => {
+      const make = makers[el.dataset.figure];
+      if (make) figures.push(make(el, { theme: theme(), intensity: 0.5 }));
+    });
+
+    dark.addEventListener("change", () => figures.forEach((f) => f.update({ theme: theme() })));
+  </script>
+
+  <script>
+    // Fade sections in once. Content stays visible without JS or with reduced motion.
+    (() => {
+      const items = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        items.forEach((el) => el.classList.add("is-in"));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+        });
+      }, { rootMargin: "0px 0px -10% 0px" });
+      items.forEach((el) => io.observe(el));
+    })();
+
+    // Contact form: post to Web3Forms and report the real result.
+    (() => {
+      const form = document.querySelector(".form");
+      const status = form.querySelector(".form__status");
+      const button = form.querySelector("button[type=submit]");
+
+      const say = (text, kind) => { status.textContent = text; status.dataset.state = kind; };
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          say("Please fill in your name, a valid email and a message.", "error");
+          form.querySelector(":invalid").focus();
+          return;
+        }
+        if (form.botcheck.checked) return;
+
+        button.disabled = true;
+        say("Sending…", "pending");
+        try {
+          const res = await fetch(form.action, {
+            method: "POST",
+            headers: { Accept: "application/json" },
+            body: new FormData(form),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (res.ok && data.success) {
+            form.reset();
+            say("Thanks, your message was sent.", "success");
+          } else {
+            say(data.message ? `Not sent: ${data.message}` : "Not sent. Please try again or use the email link.", "error");
+          }
+        } catch {
+          say("Not sent: network error. Please try again or use the email link.", "error");
+        } finally {
+          button.disabled = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
