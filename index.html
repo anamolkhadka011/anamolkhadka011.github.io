@@ -6,176 +6,219 @@
   <title>Anamol Khadka</title>
   <meta name="description" content="Senior Software Engineer: Java Microservices, Data Platforms, Generative AI">
   <meta name="color-scheme" content="light dark">
+  <script>
+    document.documentElement.classList.add("js");
+    try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <div class="container nav__inner">
-      <a class="nav__name" href="#top">Anamol Khadka</a>
-      <nav aria-label="Sections">
-        <ul class="nav__links">
+  <header class="masthead">
+    <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+    <div class="container masthead__inner">
+      <a class="masthead__name" href="#top">Anamol Khadka</a>
+      <nav class="masthead__nav" aria-label="Sections">
+        <ul>
           <li><a href="#work">Selected work</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <div class="masthead__tools">
+        <button class="tool tool--kbd" type="button" data-palette-open aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K">⌘K</button>
+        <button class="tool tool--theme" type="button" data-theme-toggle aria-pressed="false" aria-label="Dark mode">
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="name">
       <div class="container hero__grid">
-        <div class="hero__text">
-          <h1 id="name">Anamol Khadka</h1>
-          <p class="lead hero__role">Senior Software Engineer: Java Microservices, Data Platforms, Generative AI</p>
-          <p class="hero__meta"><span class="hero__place">St. Louis, MO</span> <a href="mailto:anamolkhadka87@gmail.com">anamolkhadka87@gmail.com</a> · <a href="https://www.linkedin.com/in/anamol-khadka" rel="noopener">linkedin.com/in/anamol-khadka</a></p>
+        <h1 id="name" class="hero__name"><span>Anamol</span> <span>Khadka</span></h1>
+        <div class="figure hero__figure" data-figure="terminal"></div>
+      </div>
+      <div class="container">
+        <div class="hero__foot">
+          <p class="hero__role">Senior Software Engineer: Java Microservices, Data Platforms, Generative AI</p>
+          <p class="hero__meta"><span class="hero__place">St. Louis, MO</span> <span class="nowrap"><a href="mailto:anamolkhadka87@gmail.com">anamolkhadka87@gmail.com</a></span> <span class="nowrap">· <a href="https://www.linkedin.com/in/anamol-khadka" rel="noopener">linkedin.com/in/anamol-khadka</a></span></p>
           <div class="actions">
             <a class="btn btn--primary" href="mailto:anamolkhadka87@gmail.com">Email</a>
             <a class="btn btn--secondary" href="Anamol-Khadka-Resume.pdf">Résumé</a>
           </div>
         </div>
-        <div class="figure hero__figure" data-figure="terminal"></div>
       </div>
     </section>
 
-    <section class="section reveal" id="intro" aria-labelledby="intro-h">
-      <div class="container split">
-        <h2 id="intro-h">Intro</h2>
-        <p class="lead">Java and data platform engineer with 7+ years modernizing Java systems in financial services and healthcare, including 2+ years leading technical design. I’ve led legacy Java migrations to Spring Boot microservices on Kubernetes, designed Kafka event-driven pipelines, and shipped a production LangGraph RAG agent. I bring HIPAA and PCI DSS compliance, performance engineering, and hands-on leadership of AI-assisted development.</p>
-      </div>
+    <section class="section intro" id="intro" aria-labelledby="intro-h">
+      <div class="container"><div class="intro__grid">
+        <h2 id="intro-h" class="section__head">Intro</h2>
+        <p class="intro__text reveal">Java and data platform engineer with 7+ years modernizing Java systems in financial services and healthcare, including 2+ years leading technical design. I’ve led legacy Java migrations to Spring Boot microservices on Kubernetes, designed Kafka event-driven pipelines, and shipped a production LangGraph RAG agent. I bring HIPAA and PCI DSS compliance, performance engineering, and hands-on leadership of AI-assisted development.</p>
+      </div></div>
     </section>
 
-    <section class="section" id="work" aria-labelledby="work-h">
+    <section class="band band--ink" id="work" aria-labelledby="work-h">
       <div class="container">
-        <h2 id="work-h" class="section__head">Selected work</h2>
+        <h2 id="work-h" class="band__head">Selected work</h2>
 
-        <article class="case reveal" aria-labelledby="case-1">
-          <div class="case__text">
+        <article class="spread" aria-labelledby="case-1" data-stack="langgraph langchain cortex bedrock python">
+          <button class="spread__figure reveal" type="button"><span class="figure" data-figure="hub"></span></button>
+          <div class="spread__text reveal">
+            <p class="spread__index" aria-hidden="true">01</p>
             <h3 id="case-1">Production incident triage agent</h3>
             <p class="subtitle">Edward Jones</p>
-            <p>An agentic workflow built in LangGraph, with RAG over Snowflake Cortex, that auto-triages incidents. Supporting LLM classification pipelines built with LangChain and AWS Bedrock.</p>
-            <ul class="results">
-              <li>Routes ~85% of tickets to the correct team</li>
-              <li>Cut mean triage time ~40%</li>
+            <p class="spread__desc">An agentic workflow built in LangGraph, with RAG over Snowflake Cortex, that auto-triages incidents. Supporting LLM classification pipelines built with LangChain and AWS Bedrock.</p>
+            <ul class="metrics">
+              <li><span class="metric__pre">Routes</span> <strong class="metric__num"><span class="vh">~85%</span><span aria-hidden="true" data-count="85" data-prefix="~" data-suffix="%">~85%</span></strong> <span class="metric__post">of tickets to the correct team</span></li>
+              <li><span class="metric__pre">Cut mean triage time</span> <strong class="metric__num"><span class="vh">~40%</span><span aria-hidden="true" data-count="40" data-prefix="~" data-suffix="%">~40%</span></strong></li>
             </ul>
-            <p class="stack">Stack: LangGraph · LangChain · Snowflake Cortex · AWS Bedrock · Python</p>
+            <p class="stack">Stack: <span data-skill="langgraph">LangGraph</span> · <span data-skill="langchain">LangChain</span> · <span data-skill="cortex">Snowflake Cortex</span> · <span data-skill="bedrock">AWS Bedrock</span> · <span data-skill="python">Python</span></p>
           </div>
-          <div class="figure case__figure" data-figure="hub"></div>
         </article>
 
-        <article class="case reveal" aria-labelledby="case-2">
-          <div class="case__text">
+        <article class="spread spread--flip" aria-labelledby="case-2" data-stack="java springboot docker k8s aws terraform jenkins">
+          <button class="spread__figure reveal" type="button"><span class="figure" data-figure="rebuild"></span></button>
+          <div class="spread__text reveal">
+            <p class="spread__index" aria-hidden="true">02</p>
             <h3 id="case-2">Java 8 monolith to Java 17 microservices</h3>
             <p class="subtitle">Edward Jones</p>
-            <p>Led migration of 12 legacy Java 8 monolith modules to Java 17 Spring Boot microservices on Docker and Kubernetes. Provisioned AWS EKS with Terraform and deployed through Jenkins pipelines with SonarQube quality gates.</p>
-            <ul class="results">
-              <li>Releases moved from monthly to weekly</li>
-              <li>Production incidents reduced ~30%</li>
+            <p class="spread__desc">Led migration of 12 legacy Java 8 monolith modules to Java 17 Spring Boot microservices on Docker and Kubernetes. Provisioned AWS EKS with Terraform and deployed through Jenkins pipelines with SonarQube quality gates.</p>
+            <ul class="metrics">
+              <li><span class="metric__pre">Releases moved from</span> <strong class="metric__num metric__num--word">monthly to weekly</strong></li>
+              <li><span class="metric__pre">Production incidents reduced</span> <strong class="metric__num"><span class="vh">~30%</span><span aria-hidden="true" data-count="30" data-prefix="~" data-suffix="%">~30%</span></strong></li>
             </ul>
-            <p class="stack">Stack: Java 17 · Spring Boot · Docker · Kubernetes · AWS EKS · Terraform · Jenkins</p>
+            <p class="stack">Stack: <span data-skill="java">Java 17</span> · <span data-skill="springboot">Spring Boot</span> · <span data-skill="docker">Docker</span> · <span data-skill="k8s">Kubernetes</span> · <span data-skill="aws">AWS EKS</span> · <span data-skill="terraform">Terraform</span> · <span data-skill="jenkins">Jenkins</span></p>
           </div>
-          <div class="figure case__figure" data-figure="rebuild"></div>
         </article>
 
-        <article class="case reveal" aria-labelledby="case-3">
-          <div class="case__text">
+        <article class="spread" aria-labelledby="case-3" data-stack="kafka kstreams springboot">
+          <button class="spread__figure reveal" type="button"><span class="figure" data-figure="relay"></span></button>
+          <div class="spread__text reveal">
+            <p class="spread__index" aria-hidden="true">03</p>
             <h3 id="case-3">Batch to near-real-time with Kafka</h3>
             <p class="subtitle">Edward Jones</p>
-            <p>Designed an event-driven architecture with Apache Kafka and Kafka Streams that aggregates account activity events and publishes updates to downstream services.</p>
-            <ul class="results">
-              <li>Replaced batch-based data syncs with near-real-time updates for advisor-facing views</li>
+            <p class="spread__desc">Designed an event-driven architecture with Apache Kafka and Kafka Streams that aggregates account activity events and publishes updates to downstream services.</p>
+            <ul class="metrics">
+              <li><span class="metric__pre">Replaced batch-based data syncs with</span> <strong class="metric__num metric__num--word">near-real-time</strong> <span class="metric__post">updates for advisor-facing views</span></li>
             </ul>
-            <p class="stack">Stack: Apache Kafka · Kafka Streams · Spring Boot</p>
+            <p class="stack">Stack: <span data-skill="kafka">Apache Kafka</span> · <span data-skill="kstreams">Kafka Streams</span> · <span data-skill="springboot">Spring Boot</span></p>
           </div>
-          <div class="figure case__figure" data-figure="relay"></div>
         </article>
 
-        <article class="case reveal" aria-labelledby="case-4">
-          <div class="case__text">
+        <article class="spread spread--flip" aria-labelledby="case-4" data-stack="snowflake dbt airflow python sql sigma">
+          <button class="spread__figure reveal" type="button"><span class="figure" data-figure="plot"></span></button>
+          <div class="spread__text reveal">
+            <p class="spread__index" aria-hidden="true">04</p>
             <h3 id="case-4">Governed analytics on Snowflake</h3>
             <p class="subtitle">Edward Jones</p>
-            <p>Delivered Python, SQL, and dbt pipelines on Snowflake, orchestrated by Apache Airflow.</p>
-            <ul class="results">
-              <li>25+ governed dimensional models and Sigma dashboards</li>
-              <li>Replaced 15 manual reports</li>
-              <li>Cut Snowflake compute cost ~25% with incremental models</li>
+            <p class="spread__desc">Delivered Python, SQL, and dbt pipelines on Snowflake, orchestrated by Apache Airflow.</p>
+            <ul class="metrics">
+              <li><strong class="metric__num"><span class="vh">25+</span><span aria-hidden="true" data-count="25" data-suffix="+">25+</span></strong> <span class="metric__post">governed dimensional models and Sigma dashboards</span></li>
+              <li><span class="metric__pre">Replaced</span> <strong class="metric__num"><span class="vh">15</span><span aria-hidden="true" data-count="15">15</span></strong> <span class="metric__post">manual reports</span></li>
+              <li><span class="metric__pre">Cut Snowflake compute cost</span> <strong class="metric__num"><span class="vh">~25%</span><span aria-hidden="true" data-count="25" data-prefix="~" data-suffix="%">~25%</span></strong> <span class="metric__post">with incremental models</span></li>
             </ul>
-            <p class="stack">Stack: Snowflake · dbt · Airflow · Python · SQL · Sigma</p>
+            <p class="stack">Stack: <span data-skill="snowflake">Snowflake</span> · <span data-skill="dbt">dbt</span> · <span data-skill="airflow">Airflow</span> · <span data-skill="python">Python</span> · <span data-skill="sql">SQL</span> · <span data-skill="sigma">Sigma</span></p>
           </div>
-          <div class="figure case__figure" data-figure="plot"></div>
         </article>
       </div>
     </section>
 
-    <section class="section band" id="experience" aria-labelledby="exp-h">
+    <section class="section" id="experience" aria-labelledby="exp-h">
       <div class="container">
         <h2 id="exp-h" class="section__head">Experience</h2>
-
-        <article class="role reveal">
-          <div class="role__head">
-            <h3>Senior Software Engineer, Java &amp; Data Platforms</h3>
-            <p class="subtitle">Edward Jones</p>
-            <p class="role__meta"><span>St. Louis, MO</span> <span>February 2024 – Present</span></p>
-          </div>
-          <ul class="role__list">
-            <li>Led technical design for account servicing microservices and analytics workstreams across a 7-engineer team; mentored 3 junior engineers through code reviews and design coaching.</li>
-            <li>Built REST APIs with Spring Data JPA and Hibernate, exposed through Apigee, and Angular components (TypeScript, RxJS) powering account views used by thousands of financial advisors.</li>
-            <li>Reduced p95 API latency from ~800 ms to ~300 ms by profiling services with JProfiler, Java Flight Recorder, and Dynatrace.</li>
-            <li>Led adoption of GitHub Copilot and Claude Code across 20+ engineers, defining responsible-AI guidelines and review standards that validate AI output for correctness and security.</li>
-          </ul>
-        </article>
-
-        <article class="role reveal">
-          <div class="role__head">
-            <h3>Software Engineer, Java &amp; Data</h3>
-            <p class="subtitle">Cigna / Evernorth Health Services</p>
-            <p class="role__meta"><span>St. Louis, MO</span> <span>September 2021 – January 2024</span></p>
-          </div>
-          <ul class="role__list">
-            <li>Modernized eligibility and claims applications by migrating 40+ JSP screens to Angular and Java 11 Spring Boot services.</li>
-            <li>Migrated on-premises Oracle reporting data to Snowflake, retiring 30+ legacy reports and cutting report query time ~60%.</li>
-            <li>Reduced nightly eligibility processing from ~6 hours to ~2 hours by parallelizing file ingestion with Java ExecutorService across 5M+ member records.</li>
-            <li>Orchestrated nightly ETL in Apache Airflow, raising on-time load completion to 99%.</li>
-            <li>Protected PHI to HIPAA standards through column-level masking, role-based access controls, audit logging, and restricted logs, with zero findings in internal compliance reviews.</li>
-            <li>Raised unit test coverage from ~45% to 80%+ with JUnit, Mockito, Cucumber, and pytest.</li>
-          </ul>
-        </article>
-
-        <article class="role reveal">
-          <div class="role__head">
-            <h3>Java Developer</h3>
-            <p class="subtitle">Mastercard</p>
-            <p class="role__meta"><span>O’Fallon, MO</span> <span>July 2019 – August 2021</span></p>
-          </div>
-          <ul class="role__list">
-            <li>Migrated 8 legacy EJB modules to Java 8 and Spring MVC services for payment workflows, reducing defects ~25%.</li>
-            <li>Implemented JMS-based messaging between payment services so downstream failures no longer blocked payment processing.</li>
-            <li>Built multithreaded, thread-safe reconciliation components, cutting batch runtime ~50%.</li>
-            <li>Automated daily transaction extracts and reconciliation reports, eliminating ~10 hours/week of manual spreadsheet checks.</li>
-            <li>Enforced PCI DSS controls for payment data, including restricted logging and controlled access to sensitive fields.</li>
-          </ul>
-        </article>
+        <ol class="timeline">
+          <li class="tl reveal">
+            <p class="tl__year" aria-hidden="true">2024</p>
+            <div class="tl__main">
+              <h3 class="tl__head">
+                <button class="tl__toggle" type="button" aria-expanded="true" aria-controls="role-1">
+                  <span class="tl__company">Edward Jones</span>
+                  <span class="tl__title">Senior Software Engineer, Java &amp; Data Platforms</span>                  <svg class="tl__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+              </h3>
+              <p class="tl__meta"><span>St. Louis, MO</span> <span>February 2024 – Present</span></p>
+              <div class="tl__body" id="role-1">
+                <div class="tl__inner">
+                  <ul class="tl__list">
+                    <li>Led technical design for account servicing microservices and analytics workstreams across a 7-engineer team; mentored 3 junior engineers through code reviews and design coaching.</li>
+                    <li>Built REST APIs with Spring Data JPA and Hibernate, exposed through Apigee, and Angular components (TypeScript, RxJS) powering account views used by thousands of financial advisors.</li>
+                    <li>Reduced p95 API latency from ~800 ms to ~300 ms by profiling services with JProfiler, Java Flight Recorder, and Dynatrace.</li>
+                    <li>Led adoption of GitHub Copilot and Claude Code across 20+ engineers, defining responsible-AI guidelines and review standards that validate AI output for correctness and security.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <p class="tl__year" aria-hidden="true">2021</p>
+            <div class="tl__main">
+              <h3 class="tl__head">
+                <button class="tl__toggle" type="button" aria-expanded="false" aria-controls="role-2">
+                  <span class="tl__company">Cigna / Evernorth Health Services</span>
+                  <span class="tl__title">Software Engineer, Java &amp; Data</span>                  <svg class="tl__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+              </h3>
+              <p class="tl__meta"><span>St. Louis, MO</span> <span>September 2021 – January 2024</span></p>
+              <div class="tl__body" id="role-2">
+                <div class="tl__inner">
+                  <ul class="tl__list">
+                    <li>Modernized eligibility and claims applications by migrating 40+ JSP screens to Angular and Java 11 Spring Boot services.</li>
+                    <li>Migrated on-premises Oracle reporting data to Snowflake, retiring 30+ legacy reports and cutting report query time ~60%.</li>
+                    <li>Reduced nightly eligibility processing from ~6 hours to ~2 hours by parallelizing file ingestion with Java ExecutorService across 5M+ member records.</li>
+                    <li>Orchestrated nightly ETL in Apache Airflow, raising on-time load completion to 99%.</li>
+                    <li>Protected PHI to HIPAA standards through column-level masking, role-based access controls, audit logging, and restricted logs, with zero findings in internal compliance reviews.</li>
+                    <li>Raised unit test coverage from ~45% to 80%+ with JUnit, Mockito, Cucumber, and pytest.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <p class="tl__year" aria-hidden="true">2019</p>
+            <div class="tl__main">
+              <h3 class="tl__head">
+                <button class="tl__toggle" type="button" aria-expanded="false" aria-controls="role-3">
+                  <span class="tl__company">Mastercard</span>
+                  <span class="tl__title">Java Developer</span>                  <svg class="tl__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+              </h3>
+              <p class="tl__meta"><span>O’Fallon, MO</span> <span>July 2019 – August 2021</span></p>
+              <div class="tl__body" id="role-3">
+                <div class="tl__inner">
+                  <ul class="tl__list">
+                    <li>Migrated 8 legacy EJB modules to Java 8 and Spring MVC services for payment workflows, reducing defects ~25%.</li>
+                    <li>Implemented JMS-based messaging between payment services so downstream failures no longer blocked payment processing.</li>
+                    <li>Built multithreaded, thread-safe reconciliation components, cutting batch runtime ~50%.</li>
+                    <li>Automated daily transaction extracts and reconciliation reports, eliminating ~10 hours/week of manual spreadsheet checks.</li>
+                    <li>Enforced PCI DSS controls for payment data, including restricted logging and controlled access to sensitive fields.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section class="section reveal" id="skills" aria-labelledby="skills-h">
-      <div class="container split">
-        <h2 id="skills-h">Skills</h2>
-        <dl class="skills">
-          <div><dt>Languages</dt><dd>Java (8, 11, 17), Python, SQL, TypeScript</dd></div>
-          <div><dt>Backend</dt><dd>Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs, Microservices, OAuth 2.0</dd></div>
-          <div><dt>Generative AI</dt><dd>LangChain, LangGraph, AWS Bedrock, Snowflake Cortex, RAG, Agentic Workflows, GitHub Copilot, Claude Code</dd></div>
-          <div><dt>Streaming</dt><dd>Apache Kafka, Kafka Streams, AWS SQS, JMS, Event-Driven Architecture</dd></div>
-          <div><dt>Data</dt><dd>Snowflake, Snowpark, dbt, Apache Airflow, Dimensional Modeling, Sigma, Tableau</dd></div>
-          <div><dt>Cloud &amp; DevOps</dt><dd>AWS (EC2, EKS, S3, RDS), Docker, Kubernetes, Terraform, Apigee, Jenkins, GitHub Actions</dd></div>
+    <section class="section section--alt" id="skills" aria-labelledby="skills-h">
+      <div class="container">
+        <h2 id="skills-h" class="section__head">Skills</h2>
+        <dl class="skills reveal">
+          <div><dt>Languages</dt><dd><a class="skill" href="#case-2" data-skill="java">Java (8, 11, 17)</a>, <a class="skill" href="#case-1" data-skill="python">Python</a>, <a class="skill" href="#case-4" data-skill="sql">SQL</a>, TypeScript</dd></div>
+          <div><dt>Backend</dt><dd><a class="skill" href="#case-2" data-skill="springboot">Spring Boot</a>, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs, Microservices, OAuth 2.0</dd></div>
+          <div><dt>Generative AI</dt><dd><a class="skill" href="#case-1" data-skill="langchain">LangChain</a>, <a class="skill" href="#case-1" data-skill="langgraph">LangGraph</a>, <a class="skill" href="#case-1" data-skill="bedrock">AWS Bedrock</a>, <a class="skill" href="#case-1" data-skill="cortex">Snowflake Cortex</a>, RAG, Agentic Workflows, GitHub Copilot, Claude Code</dd></div>
+          <div><dt>Streaming</dt><dd><a class="skill" href="#case-3" data-skill="kafka">Apache Kafka</a>, <a class="skill" href="#case-3" data-skill="kstreams">Kafka Streams</a>, AWS SQS, JMS, Event-Driven Architecture</dd></div>
+          <div><dt>Data</dt><dd><a class="skill" href="#case-4" data-skill="snowflake">Snowflake</a>, Snowpark, <a class="skill" href="#case-4" data-skill="dbt">dbt</a>, <a class="skill" href="#case-4" data-skill="airflow">Apache Airflow</a>, Dimensional Modeling, <a class="skill" href="#case-4" data-skill="sigma">Sigma</a>, Tableau</dd></div>
+          <div><dt>Cloud &amp; DevOps</dt><dd><a class="skill" href="#case-2" data-skill="aws">AWS (EC2, EKS, S3, RDS)</a>, <a class="skill" href="#case-2" data-skill="docker">Docker</a>, <a class="skill" href="#case-2" data-skill="k8s">Kubernetes</a>, <a class="skill" href="#case-2" data-skill="terraform">Terraform</a>, Apigee, <a class="skill" href="#case-2" data-skill="jenkins">Jenkins</a>, GitHub Actions</dd></div>
           <div><dt>Databases</dt><dd>PostgreSQL, Oracle, SQL Server, MySQL, Redis</dd></div>
           <div><dt>Observability</dt><dd>JProfiler, Java Flight Recorder, Dynatrace, Splunk, CloudWatch</dd></div>
           <div><dt>Testing</dt><dd>JUnit 5, Mockito, Cucumber, pytest, SonarQube, dbt Tests, Great Expectations</dd></div>
@@ -184,51 +227,59 @@
       </div>
     </section>
 
-    <section class="section reveal" id="education" aria-labelledby="edu-h">
-      <div class="container split">
-        <h2 id="edu-h">Education</h2>
-        <div>
+    <section class="section" id="education" aria-labelledby="edu-h">
+      <div class="container"><div class="edu">
+        <h2 id="edu-h" class="section__head">Education</h2>
+        <div class="reveal">
           <h3 class="edu__title">Master’s Degree, Information Technology Management</h3>
           <p class="subtitle">Webster University, St. Louis, MO</p>
         </div>
-      </div>
+      </div></div>
     </section>
 
-    <section class="section reveal" id="contact" aria-labelledby="contact-h">
-      <div class="container">
-        <h2 id="contact-h" class="section__head">Contact</h2>
-        <div class="contact">
+    <section class="band band--tint" id="contact" aria-labelledby="contact-h">
+      <div class="container contact">
+        <div class="contact__lead">
+          <h2 id="contact-h" class="contact__head">Contact</h2>
           <ul class="contact__links">
-            <li><a href="mailto:anamolkhadka87@gmail.com">Email</a> <span class="contact__value">anamolkhadka87@gmail.com</span></li>
+            <li>
+              <a href="mailto:anamolkhadka87@gmail.com">Email</a>
+              <span class="contact__value">anamolkhadka87@gmail.com
+                <button class="copy" type="button" data-copy="anamolkhadka87@gmail.com" aria-label="Copy email">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg>
+                </button>
+                <span class="copy__status" role="status" aria-live="polite"></span>
+              </span>
+            </li>
             <li><a href="https://www.linkedin.com/in/anamol-khadka" rel="noopener">LinkedIn</a> <span class="contact__value">linkedin.com/in/anamol-khadka</span></li>
             <li><a href="Anamol-Khadka-Resume.pdf">Résumé (PDF: Anamol-Khadka-Resume.pdf)</a></li>
           </ul>
-
-          <form class="form" action="https://api.web3forms.com/submit" method="POST" novalidate>
-            <input type="hidden" name="access_key" value="e3f691fd-1ec8-4787-be22-60136acec368">
-            <input type="hidden" name="subject" value="Portfolio contact form">
-            <div class="form__trap" aria-hidden="true">
-              <label for="botcheck">Leave this empty</label>
-              <input type="checkbox" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off">
-            </div>
-            <div class="field">
-              <label for="f-name">Name</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required>
-            </div>
-            <div class="field">
-              <label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div class="field">
-              <label for="f-message">Message</label>
-              <textarea id="f-message" name="message" rows="6" required></textarea>
-            </div>
-            <div class="form__foot">
-              <button class="btn btn--primary" type="submit">Send</button>
-              <p class="form__status" role="status" aria-live="polite"></p>
-            </div>
-          </form>
         </div>
+
+        <form class="form reveal" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" value="e3f691fd-1ec8-4787-be22-60136acec368">
+          <input type="hidden" name="subject" value="Portfolio contact form">
+          <div class="form__trap" aria-hidden="true">
+            <label for="botcheck">Leave this empty</label>
+            <input type="checkbox" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="6" required></textarea>
+          </div>
+          <div class="form__foot">
+            <button class="btn btn--primary" type="submit">Send</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
       </div>
     </section>
   </main>
@@ -240,77 +291,314 @@
     </div>
   </footer>
 
+  <dialog class="palette" aria-label="⌘K">
+    <div class="palette__box">
+      <input class="palette__input" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="⌘K" autocomplete="off" spellcheck="false">
+      <ul class="palette__list" id="palette-list" role="listbox" aria-label="⌘K">
+        <li role="option" id="pal-intro" data-href="#intro">Intro</li>
+        <li role="option" id="pal-work" data-href="#work">Selected work</li>
+        <li role="option" id="pal-exp" data-href="#experience">Experience</li>
+        <li role="option" id="pal-skills" data-href="#skills">Skills</li>
+        <li role="option" id="pal-edu" data-href="#education">Education</li>
+        <li role="option" id="pal-contact" data-href="#contact">Contact</li>
+        <li role="option" id="pal-email" data-copy="anamolkhadka87@gmail.com">Email <span class="palette__hint">anamolkhadka87@gmail.com</span></li>
+        <li role="option" id="pal-li" data-open="https://www.linkedin.com/in/anamol-khadka">LinkedIn <span class="palette__hint">linkedin.com/in/anamol-khadka</span></li>
+        <li role="option" id="pal-cv" data-download="Anamol-Khadka-Resume.pdf">Résumé (PDF: Anamol-Khadka-Resume.pdf)</li>
+      </ul>
+      <p class="palette__status" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <script>
+  (() => {
+    const root = document.documentElement;
+    const mqDark = matchMedia("(prefers-color-scheme: dark)");
+    const mqReduce = matchMedia("(prefers-reduced-motion: reduce)");
+    const reduced = () => mqReduce.matches;
+    const theme = () => root.dataset.theme || (mqDark.matches ? "dark" : "light");
+    const themeListeners = [];
+    window.portfolio = { theme, reduced, onTheme: (fn) => themeListeners.push(fn) };
+
+    /* theme toggle: overrides the system setting and remembers it */
+    const toggle = document.querySelector("[data-theme-toggle]");
+    const syncTheme = () => {
+      const t = theme();
+      toggle.setAttribute("aria-pressed", String(t === "dark"));
+      themeListeners.forEach((fn) => fn(t));
+    };
+    toggle.addEventListener("click", () => {
+      root.dataset.theme = theme() === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch {}
+      syncTheme();
+    });
+    mqDark.addEventListener("change", syncTheme);
+    syncTheme();
+
+    /* scroll progress and current section */
+    const bar = document.querySelector(".progress__bar");
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
+        ticking = false;
+      });
+    };
+    addEventListener("scroll", onScroll, { passive: true });
+    addEventListener("resize", onScroll);
+    onScroll();
+
+    const navLinks = [...document.querySelectorAll(".masthead__nav a")];
+    const tracked = navLinks.map((a) => document.querySelector(a.getAttribute("href")));
+    if ("IntersectionObserver" in window) {
+      const seen = new Map();
+      const so = new IntersectionObserver((entries) => {
+        entries.forEach((e) => seen.set(e.target, e.isIntersecting));
+        const current = tracked.find((s) => seen.get(s));
+        navLinks.forEach((a, i) => {
+          if (tracked[i] === current) a.setAttribute("aria-current", "true");
+          else a.removeAttribute("aria-current");
+        });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+      tracked.forEach((s) => s && so.observe(s));
+    }
+
+    /* reveals and count-up, once each */
+    const countUp = (el) => {
+      const end = Number(el.dataset.count), pre = el.dataset.prefix || "", suf = el.dataset.suffix || "";
+      if (reduced() || !end) return;
+      const t0 = performance.now(), dur = 700;
+      const step = (now) => {
+        const k = Math.min(1, (now - t0) / dur);
+        el.textContent = pre + Math.round(end * (1 - Math.pow(1 - k, 3))) + suf;
+        if (k < 1) requestAnimationFrame(step);
+      };
+      el.textContent = pre + "0" + suf;
+      requestAnimationFrame(step);
+    };
+    const reveals = document.querySelectorAll(".reveal");
+    const counters = document.querySelectorAll("[data-count]");
+    if (!("IntersectionObserver" in window) || reduced()) {
+      reveals.forEach((el) => el.classList.add("is-in"));
+    } else {
+      const ro = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          e.target.classList.add("is-in");
+          ro.unobserve(e.target);
+        });
+      }, { rootMargin: "0px 0px -12% 0px" });
+      reveals.forEach((el) => ro.observe(el));
+      const co = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          countUp(e.target);
+          co.unobserve(e.target);
+        });
+      }, { rootMargin: "0px 0px -15% 0px" });
+      counters.forEach((el) => co.observe(el));
+    }
+
+    /* expandable experience */
+    document.querySelectorAll(".tl__toggle").forEach((btn) => {
+      const body = document.getElementById(btn.getAttribute("aria-controls"));
+      const set = (open) => {
+        btn.setAttribute("aria-expanded", String(open));
+        body.classList.toggle("is-open", open);
+      };
+      set(btn.getAttribute("aria-expanded") === "true");
+      btn.addEventListener("click", () => set(btn.getAttribute("aria-expanded") !== "true"));
+    });
+
+    /* skill <-> work linking */
+    const spreads = [...document.querySelectorAll(".spread")];
+    const skillEls = [...document.querySelectorAll(".skills [data-skill]")];
+    const stackOf = (sp) => sp.dataset.stack.split(" ");
+    const lightCases = (key, on) => spreads.forEach((sp) => sp.classList.toggle("is-linked", on && stackOf(sp).includes(key)));
+    skillEls.forEach((el) => {
+      const key = el.dataset.skill;
+      const on = () => lightCases(key, true), off = () => lightCases(key, false);
+      el.addEventListener("pointerenter", on); el.addEventListener("pointerleave", off);
+      el.addEventListener("focus", on); el.addEventListener("blur", off);
+    });
+    spreads.forEach((sp) => {
+      const keys = stackOf(sp);
+      const set = (v) => skillEls.forEach((el) => el.classList.toggle("is-linked", v && keys.includes(el.dataset.skill)));
+      sp.addEventListener("pointerenter", () => set(true));
+      sp.addEventListener("pointerleave", () => set(false));
+      sp.addEventListener("focusin", () => set(true));
+      sp.addEventListener("focusout", (e) => { if (!sp.contains(e.relatedTarget)) set(false); });
+    });
+
+    /* copy email */
+    const copyText = async (text) => {
+      try { await navigator.clipboard.writeText(text); return true; }
+      catch {
+        const ta = Object.assign(document.createElement("textarea"), { value: text });
+        ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.append(ta); ta.select();
+        let ok = false; try { ok = document.execCommand("copy"); } catch {}
+        ta.remove(); return ok;
+      }
+    };
+    document.querySelectorAll("button.copy").forEach((btn) => {
+      const status = btn.parentElement.querySelector(".copy__status");
+      let t;
+      btn.addEventListener("click", async () => {
+        if (!(await copyText(btn.dataset.copy))) return;
+        status.textContent = "Copied";
+        clearTimeout(t); t = setTimeout(() => { status.textContent = ""; }, 1800);
+      });
+    });
+
+    /* command palette */
+    const dlg = document.querySelector(".palette");
+    const input = dlg.querySelector(".palette__input");
+    const opts = [...dlg.querySelectorAll("[role=option]")];
+    const pstatus = dlg.querySelector(".palette__status");
+    let active = 0;
+    const visible = () => opts.filter((o) => !o.hidden);
+    const paint = () => {
+      const v = visible();
+      opts.forEach((o) => o.setAttribute("aria-selected", "false"));
+      if (!v.length) { input.removeAttribute("aria-activedescendant"); return; }
+      active = Math.max(0, Math.min(active, v.length - 1));
+      v[active].setAttribute("aria-selected", "true");
+      input.setAttribute("aria-activedescendant", v[active].id);
+      v[active].scrollIntoView({ block: "nearest" });
+    };
+    const openPalette = () => {
+      if (dlg.open) return;
+      input.value = ""; opts.forEach((o) => { o.hidden = false; }); active = 0; pstatus.textContent = "";
+      dlg.showModal(); input.focus(); paint();
+    };
+    const run = async (o) => {
+      if (!o) return;
+      if (o.dataset.href) {
+        dlg.close();
+        const target = document.querySelector(o.dataset.href);
+        target.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" });
+        target.setAttribute("tabindex", "-1"); target.focus({ preventScroll: true });
+      } else if (o.dataset.copy) {
+        if (await copyText(o.dataset.copy)) { pstatus.textContent = "Copied"; setTimeout(() => dlg.open && dlg.close(), 900); }
+      } else if (o.dataset.open) {
+        dlg.close(); window.open(o.dataset.open, "_blank", "noopener");
+      } else if (o.dataset.download) {
+        dlg.close();
+        const a = Object.assign(document.createElement("a"), { href: o.dataset.download, download: "" });
+        document.body.append(a); a.click(); a.remove();
+      }
+    };
+    input.addEventListener("input", () => {
+      const q = input.value.trim().toLowerCase();
+      opts.forEach((o) => { o.hidden = q !== "" && !o.textContent.toLowerCase().includes(q); });
+      active = 0; paint();
+    });
+    input.addEventListener("keydown", (e) => {
+      const v = visible();
+      if (e.key === "ArrowDown") { e.preventDefault(); active = (active + 1) % Math.max(1, v.length); paint(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); active = (active - 1 + v.length) % Math.max(1, v.length); paint(); }
+      else if (e.key === "Home") { e.preventDefault(); active = 0; paint(); }
+      else if (e.key === "End") { e.preventDefault(); active = v.length - 1; paint(); }
+      else if (e.key === "Enter") { e.preventDefault(); run(v[active]); }
+    });
+    opts.forEach((o) => {
+      o.addEventListener("click", () => run(o));
+      o.addEventListener("pointermove", () => { const i = visible().indexOf(o); if (i !== active) { active = i; paint(); } });
+    });
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+    document.querySelector("[data-palette-open]").addEventListener("click", openPalette);
+    addEventListener("keydown", (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        dlg.open ? dlg.close() : openPalette();
+      }
+    });
+
+    /* contact form: post to Web3Forms and report the real result */
+    const form = document.querySelector(".form");
+    const status = form.querySelector(".form__status");
+    const button = form.querySelector("button[type=submit]");
+    const say = (text, kind) => { status.textContent = text; status.dataset.state = kind; };
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!form.checkValidity()) {
+        say("Please fill in your name, a valid email and a message.", "error");
+        form.querySelector(":invalid").focus();
+        return;
+      }
+      if (form.botcheck.checked) return;
+      button.disabled = true;
+      say("Sending…", "pending");
+      try {
+        const res = await fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.success) { form.reset(); say("Thanks, your message was sent.", "success"); }
+        else say(data.message ? `Not sent: ${data.message}` : "Not sent. Please try again or use the email link.", "error");
+      } catch {
+        say("Not sent: network error. Please try again or use the email link.", "error");
+      } finally {
+        button.disabled = false;
+      }
+    });
+  })();
+  </script>
+
   <script type="module">
     import { terminal, hub, rebuild, relay, plot } from "https://cdn.jsdelivr.net/npm/@lucasmarkes/hairline@0.5.1/dist/index.js";
 
+    const P = window.portfolio;
     const makers = { terminal, hub, rebuild, relay, plot };
-    const dark = matchMedia("(prefers-color-scheme: dark)");
-    const theme = () => (dark.matches ? "dark" : "light");
-    const figures = [];
+    const BASE = 0.7, RAISED = 0.9;
+    const figures = new Map();
 
     document.querySelectorAll("[data-figure]").forEach((el) => {
       const make = makers[el.dataset.figure];
-      if (make) figures.push(make(el, { theme: theme(), intensity: 0.5 }));
+      if (!make) return;
+      const hero = el.dataset.figure === "terminal";
+      let rest = null, touring = false, moved = false, timer = 0, fig = null;
+      const finish = () => {
+        touring = false; moved = false; clearTimeout(timer);
+        el.classList.remove("is-touring");
+        fig.update({ play: false });
+      };
+      fig = make(el, {
+        theme: P.theme(), intensity: BASE, play: hero,
+        onRead: (text) => {
+          if (rest === null) { rest = text; return; }
+          if (!touring) return;
+          if (text !== rest) moved = true;
+          else if (moved) finish();
+        },
+      });
+      figures.set(el, {
+        fig,
+        tour() {
+          if (hero || touring || P.reduced()) return;
+          touring = true; moved = false;
+          el.classList.add("is-touring");
+          el.dispatchEvent(new PointerEvent("pointerleave", { pointerType: "mouse" }));
+          fig.update({ play: true });
+          timer = setTimeout(finish, 20000);
+        },
+      });
     });
 
-    dark.addEventListener("change", () => figures.forEach((f) => f.update({ theme: theme() })));
-  </script>
+    P.onTheme((t) => figures.forEach(({ fig }) => fig.update({ theme: t })));
 
-  <script>
-    // Fade sections in once. Content stays visible without JS or with reduced motion.
-    (() => {
-      const items = document.querySelectorAll(".reveal");
-      if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        items.forEach((el) => el.classList.add("is-in"));
-        return;
-      }
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
-        });
-      }, { rootMargin: "0px 0px -10% 0px" });
-      items.forEach((el) => io.observe(el));
-    })();
-
-    // Contact form: post to Web3Forms and report the real result.
-    (() => {
-      const form = document.querySelector(".form");
-      const status = form.querySelector(".form__status");
-      const button = form.querySelector("button[type=submit]");
-
-      const say = (text, kind) => { status.textContent = text; status.dataset.state = kind; };
-
-      form.addEventListener("submit", async (event) => {
-        event.preventDefault();
-        if (!form.checkValidity()) {
-          say("Please fill in your name, a valid email and a message.", "error");
-          form.querySelector(":invalid").focus();
-          return;
-        }
-        if (form.botcheck.checked) return;
-
-        button.disabled = true;
-        say("Sending…", "pending");
-        try {
-          const res = await fetch(form.action, {
-            method: "POST",
-            headers: { Accept: "application/json" },
-            body: new FormData(form),
-          });
-          const data = await res.json().catch(() => ({}));
-          if (res.ok && data.success) {
-            form.reset();
-            say("Thanks, your message was sent.", "success");
-          } else {
-            say(data.message ? `Not sent: ${data.message}` : "Not sent. Please try again or use the email link.", "error");
-          }
-        } catch {
-          say("Not sent: network error. Please try again or use the email link.", "error");
-        } finally {
-          button.disabled = false;
-        }
-      });
-    })();
+    document.querySelectorAll(".spread").forEach((sp) => {
+      const rec = figures.get(sp.querySelector("[data-figure]"));
+      if (!rec) return;
+      const up = () => rec.fig.update({ intensity: RAISED });
+      const down = () => rec.fig.update({ intensity: BASE });
+      sp.addEventListener("pointerenter", up);
+      sp.addEventListener("pointerleave", down);
+      sp.addEventListener("focusin", up);
+      sp.addEventListener("focusout", (e) => { if (!sp.contains(e.relatedTarget)) down(); });
+      sp.querySelector(".spread__figure").addEventListener("click", () => rec.tour());
+    });
   </script>
 </body>
 </html>
