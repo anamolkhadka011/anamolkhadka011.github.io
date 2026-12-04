@@ -298,63 +298,71 @@
           </ul>
         </div>
 
-        <form class="form reveal" action="https://api.web3forms.com/submit" method="POST" novalidate>
-          <input type="hidden" name="access_key" value="e3f691fd-1ec8-4787-be22-60136acec368">
-          <input type="hidden" name="subject" value="Portfolio contact form">
-          <div class="form__trap" aria-hidden="true">
-            <label for="botcheck">Leave this empty</label>
-            <input type="checkbox" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off">
-          </div>
-          <input type="hidden" name="reason" disabled>
-          <p class="req__line"><span class="req__method">POST</span> <span class="req__url">https://api.web3forms.com/submit</span></p>
-          <div class="req__reasons" role="group" aria-label="Reason">
-            <button class="rchip" type="button" aria-pressed="false">Hiring</button>
-            <button class="rchip" type="button" aria-pressed="false">Collaboration</button>
-            <button class="rchip" type="button" aria-pressed="false">Just saying hi</button>
-          </div>
-          <div class="ftabs" role="tablist" aria-label="Request format">
-            <button class="ftab" type="button" role="tab" id="rtab-form" aria-controls="rpane-form" aria-selected="true">Form</button>
-            <button class="ftab" type="button" role="tab" id="rtab-curl" aria-controls="rpane-curl" aria-selected="false" tabindex="-1">cURL</button>
-            <button class="ftab" type="button" role="tab" id="rtab-fetch" aria-controls="rpane-fetch" aria-selected="false" tabindex="-1">fetch</button>
-          </div>
-          <div class="rpane" role="tabpanel" id="rpane-form" aria-labelledby="rtab-form">
-            <div class="field">
-              <label for="f-name">Name</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required>
+        <div class="post reveal">
+          <form class="post__form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="e3f691fd-1ec8-4787-be22-60136acec368">
+            <input type="hidden" name="subject" value="Portfolio contact form">
+            <div class="form__trap" aria-hidden="true">
+              <label for="botcheck">Leave this empty</label>
+              <input type="checkbox" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off">
             </div>
-            <div class="field">
-              <label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            <div class="post__stage">
+              <div class="postcard">
+                <div class="postcard__inner">
+                  <div class="postcard__face postcard__back">
+                    <div class="postcard__msg">
+                      <label class="postcard__dear" for="f-message"><span class="vh">Message: </span>Dear Anamol,</label>
+                      <textarea id="f-message" name="message" rows="5" required></textarea>
+                      <p class="postcard__note" id="n-message" hidden></p>
+                    </div>
+                    <div class="postcard__addr">
+                      <div class="stamp" aria-hidden="true">
+                        <svg class="stamp__svg" viewBox="0 0 80 96" focusable="false">
+                          <rect class="stamp__paper" x="3" y="3" width="74" height="90"/>
+                          <rect class="stamp__perf" x="3" y="3" width="74" height="90"/>
+                          <rect class="stamp__frame" x="10" y="10" width="60" height="76"/>
+                          <path class="stamp__arch" d="M20 74 C 24 8, 56 8, 60 74 M27 74 C 30 24, 50 24, 53 74 M14 74 H66"/>
+                        </svg>
+                        <span class="postmark"><b>SENT</b><time class="postmark__date"></time><span class="postmark__time"></span></span>
+                        <span class="rts">Return to sender</span>
+                      </div>
+                      <p class="postcard__to"><span class="postcard__key">To:</span> Anamol Khadka, St. Louis, MO</p>
+                      <p class="postcard__from postcard__key">From:</p>
+                      <div class="pline">
+                        <label for="f-name">Name</label>
+                        <input id="f-name" name="name" type="text" autocomplete="name" required>
+                      </div>
+                      <p class="postcard__note" id="n-name" hidden></p>
+                      <div class="pline">
+                        <label for="f-email">Email</label>
+                        <input id="f-email" name="email" type="email" autocomplete="email" required>
+                      </div>
+                      <p class="postcard__note" id="n-email" hidden></p>
+                    </div>
+                  </div>
+                  <div class="postcard__face postcard__pic" aria-hidden="true">
+                    <svg class="postcard__scene" viewBox="0 0 640 380" focusable="false">
+                      <path d="M40 200h40v120H40zM86 160h34v160H86zM126 236h30v84h-30zM162 196h26v124h-26zM454 226h30v94h-30zM490 150h38v170h-38zM534 206h28v114h-28zM568 248h32v72h-32z"/>
+                      <path d="M290 320v-36h60v36M304 284v-18h32v18M304 266q16-26 32 0M320 248v-12"/>
+                      <path class="postcard__arch" d="M200 320 C 230 -40, 410 -40, 440 320 M226 320 C 250 -14, 390 -14, 414 320"/>
+                      <path d="M20 320H620"/>
+                      <path class="postcard__river" d="M40 344H600M80 362H560"/>
+                    </svg>
+                    <p class="postcard__greet">Greetings from St. Louis</p>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="field">
-              <label for="f-message">Message</label>
-              <textarea id="f-message" name="message" rows="6" required aria-describedby="f-len"></textarea>
-              <p class="req__len" id="f-len">Content-Length: 0</p>
+            <div class="post__foot">
+              <button class="btn btn--primary" type="submit">Send postcard</button>
+              <p class="post__status" role="status" aria-live="polite"></p>
             </div>
-            <pre class="json req__json" aria-label="JSON body preview"><code></code></pre>
-            <div class="form__foot">
-              <button class="btn btn--primary" type="submit">Send</button>
-              <p class="form__status" role="status" aria-live="polite"></p>
-            </div>
+          </form>
+          <div class="post__done" hidden>
+            <p class="post__done-msg" tabindex="-1">Postcard delivered. I’ll write back soon.</p>
+            <button class="btn btn--secondary" type="button">Write another</button>
           </div>
-          <div class="rpane" role="tabpanel" id="rpane-curl" aria-labelledby="rtab-curl" hidden>
-            <div class="code"><pre tabindex="0" aria-label="cURL request"><code></code></pre><span class="code__copy"><button class="copy copy--text" type="button" data-copy="">Copy</button><span class="copy__status" role="status" aria-live="polite"></span></span></div>
-          </div>
-          <div class="rpane" role="tabpanel" id="rpane-fetch" aria-labelledby="rtab-fetch" hidden>
-            <div class="code"><pre tabindex="0" aria-label="fetch request"><code></code></pre><span class="code__copy"><button class="copy copy--text" type="button" data-copy="">Copy</button><span class="copy__status" role="status" aria-live="polite"></span></span></div>
-          </div>
-          <div class="journey">
-            <span class="figure journey__fig" data-figure="relay"></span>
-            <div class="journey__track">
-              <ol class="journey__hops" aria-label="Request journey">
-                <li class="hop"><span class="hop__dot" aria-hidden="true"></span><span class="hop__label">browser</span></li>
-                <li class="hop"><span class="hop__dot" aria-hidden="true"></span><span class="hop__label">api.<wbr>web3forms.com</span></li>
-                <li class="hop"><span class="hop__dot" aria-hidden="true"></span><span class="hop__label">inbox</span></li>
-              </ol>
-              <span class="journey__packet" aria-hidden="true"></span>
-            </div>
-          </div>
-        </form>
+        </div>
       </div>
     </section>
   </main>
@@ -639,7 +647,7 @@
       contact: () => {
         const a = el("a", "", "anamolkhadka87@gmail.com"); a.href = "mailto:anamolkhadka87@gmail.com";
         line(a);
-        document.querySelector("#contact .form").scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "center" });
+        document.querySelector("#contact .post").scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "center" });
       },
       resume: () => openUrl("Anamol-Khadka-Resume.pdf", "Anamol-Khadka-Resume.pdf"),
       linkedin: () => openUrl("https://www.linkedin.com/in/anamol-khadka", "linkedin.com/in/anamol-khadka"),
@@ -726,36 +734,83 @@
       }
     });
 
-    /* contact form: post to Web3Forms and report the real result */
-    const form = document.querySelector(".form");
-    const status = form.querySelector(".form__status");
+    /* contact postcard: post to Web3Forms and report the real result */
+    const post = document.querySelector(".post");
+    const form = post.querySelector(".post__form");
+    const stage = form.querySelector(".post__stage");
+    const card = form.querySelector(".postcard");
+    const inner = form.querySelector(".postcard__inner");
+    const status = form.querySelector(".post__status");
     const button = form.querySelector("button[type=submit]");
-    const say = (text, kind) => { status.textContent = text; status.dataset.state = kind; };
+    const dateEl = form.querySelector(".postmark__date");
+    const timeEl = form.querySelector(".postmark__time");
+    const done = post.querySelector(".post__done");
+    const msg = form.elements.message;
+    const fields = [msg, form.elements.name, form.elements.email];
+    const NOTES = {
+      message: () => "Blank card: please write a message",
+      name: () => "Address incomplete: please add your name",
+      email: (f) => (f.value ? "Address incomplete: please check your email" : "Address incomplete: please add your email"),
+    };
+    const note = (f) => document.getElementById("n-" + f.name);
+    const clearNote = (f) => { note(f).hidden = true; f.removeAttribute("aria-invalid"); f.removeAttribute("aria-describedby"); };
+    const say = (...parts) => status.replaceChildren(...parts);
+    const grow = () => { msg.style.height = "auto"; msg.style.height = msg.scrollHeight + "px"; };
+    const play = (el, frames, opts) => (reduced() ? Promise.resolve() : el.animate(frames, { easing: "cubic-bezier(0.65, 0, 0.35, 1)", fill: "forwards", ...opts }).finished);
+    const wait = (ms) => new Promise((r) => setTimeout(r, reduced() ? 0 : ms));
+    const stampIn = (cls) => { card.classList.remove("is-stamped", "is-returned"); void card.offsetWidth; if (cls) card.classList.add(cls); };
+    msg.addEventListener("input", grow);
+    form.addEventListener("input", (e) => { if (fields.includes(e.target) && e.target.value.trim() && e.target.checkValidity()) clearNote(e.target); });
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      if (!form.checkValidity()) {
-        say("Please fill in your name, a valid email and a message.", "error");
-        form.querySelector(":invalid").focus();
+      fields.forEach(clearNote);
+      const bad = fields.filter((f) => !f.value.trim() || !f.checkValidity());
+      if (bad.length) {
+        bad.forEach((f) => { const n = note(f); n.textContent = NOTES[f.name](f); n.hidden = false; f.setAttribute("aria-invalid", "true"); f.setAttribute("aria-describedby", n.id); });
+        say();
+        bad[0].focus();
+        play(card, [{ translate: "0" }, { translate: "-10px 0" }, { translate: "8px 0" }, { translate: "-5px 0" }, { translate: "0" }], { duration: 380, fill: "none" });
         return;
       }
       if (form.botcheck.checked) return;
+      const now = new Date();
+      dateEl.dateTime = now.toISOString();
+      dateEl.textContent = now.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }).toUpperCase();
+      timeEl.textContent = now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+      stampIn("is-stamped");
       button.disabled = true;
-      say("Sending…", "pending");
-      const trip = journey.start();
-      const t0 = performance.now();
-      let res = null;
+      say("Sending…");
+      let ok = false;
       try {
-        res = await fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
+        const [res] = await Promise.all([
+          fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) }),
+          wait(700),
+        ]);
         const data = await res.json().catch(() => ({}));
-        const ms = Math.round(performance.now() - t0);
-        if (res.ok && data.success) { form.reset(); say("Thanks, your message was sent.", "success"); trip.end(true, res.status, ms); }
-        else { say(data.message ? `Not sent: ${data.message}` : "Not sent. Please try again or use the email link.", "error"); trip.end(false, res.status, ms); }
-      } catch {
-        say("Not sent: network error. Please try again or use the email link.", "error");
-        trip.end(false, 0, Math.round(performance.now() - t0));
-      } finally {
-        button.disabled = false;
+        ok = res.ok && data.success === true;
+      } catch {}
+      if (ok) {
+        say();
+        await play(inner, [{ transform: "rotateY(0deg)" }, { transform: "rotateY(180deg)" }], { duration: 800 });
+        await wait(1100);
+        await play(stage, [{ translate: "0", opacity: 1 }, { translate: "110% 0", opacity: 0 }], { duration: 600, easing: "cubic-bezier(0.7, 0, 0.84, 0)" });
+        form.hidden = true;
+        done.hidden = false;
+        [inner, stage].forEach((el) => el.getAnimations().forEach((a) => a.cancel()));
+        form.reset(); grow(); stampIn();
+        done.querySelector(".post__done-msg").focus();
+      } else {
+        card.classList.add("is-returned");
+        const a = Object.assign(document.createElement("a"), { href: "mailto:anamolkhadka87@gmail.com", textContent: "anamolkhadka87@gmail.com" });
+        say("Something went wrong. Email me directly at ", a, ".");
       }
+      button.disabled = false;
+    });
+    done.querySelector("button").addEventListener("click", () => {
+      done.hidden = true;
+      form.hidden = false;
+      play(stage, [{ translate: "-48px 0", opacity: 0 }, { translate: "0", opacity: 1 }], { duration: 420, easing: "cubic-bezier(0.16, 1, 0.3, 1)", fill: "none" });
+      msg.focus();
     });
 
     /* shared: editor-style tabs with arrow keys; onShow runs for the newly shown panel */
@@ -1102,78 +1157,6 @@
       const go = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { go.disconnect(); setView(sx.dataset.view === "graph"); } }, { threshold: 0.2 });
       go.observe(graphBox);
     } else setView(false);
-
-    /* contact: reason chips, live JSON / cURL / fetch, Content-Length */
-    const reasonInput = form.elements.reason;
-    const rchips = [...form.querySelectorAll(".rchip")];
-    const msg = form.elements.message;
-    const lenEl = form.querySelector(".req__len");
-    const jsonCode = form.querySelector(".req__json code");
-    const curlPane = document.getElementById("rpane-curl"), fetchPane = document.getElementById("rpane-fetch");
-    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-    const fields = () => {
-      const f = { name: form.elements.name.value, email: form.elements.email.value, message: msg.value };
-      if (!reasonInput.disabled) f.reason = reasonInput.value;
-      return f;
-    };
-    const sq = (s) => "'" + s.replace(/'/g, "'\\''") + "'";
-    const refresh = () => {
-      const f = fields();
-      lenEl.textContent = "Content-Length: " + msg.value.length;
-      const rows = Object.entries(f).map(([k, v]) => `  <span class="j-k">${esc(JSON.stringify(k))}</span><span class="j-p">:</span> <span class="j-s">${esc(JSON.stringify(v))}</span>`);
-      jsonCode.innerHTML = `<span class="j-p">{</span>\n${rows.join('<span class="j-p">,</span>\n')}\n<span class="j-p">}</span>`;
-      const all = { access_key: form.elements.access_key.value, subject: form.elements.subject.value, ...f };
-      const curl = ["curl -X POST " + form.action + " \\", '  -H "Accept: application/json" \\']
-        .concat(Object.entries(all).map(([k, v], i, a) => `  --form-string ${sq(k + "=" + v)}` + (i < a.length - 1 ? " \\" : ""))).join("\n");
-      const fetchCode = ["const body = new FormData();"]
-        .concat(Object.entries(all).map(([k, v]) => `body.append(${JSON.stringify(k)}, ${JSON.stringify(v)});`))
-        .concat([`const res = await fetch(${JSON.stringify(form.action)}, {`, '  method: "POST",', '  headers: { Accept: "application/json" },', "  body,", "});", "console.log(res.status, await res.json());"]).join("\n");
-      [[curlPane, curl], [fetchPane, fetchCode]].forEach(([p, code]) => { p.querySelector("code").textContent = code; p.querySelector(".copy").dataset.copy = code; });
-    };
-    rchips.forEach((b) => b.addEventListener("click", () => {
-      const on = b.getAttribute("aria-pressed") !== "true";
-      rchips.forEach((c) => c.setAttribute("aria-pressed", String(c === b && on)));
-      reasonInput.disabled = !on; reasonInput.value = on ? b.textContent : "";
-      refresh();
-    }));
-    form.addEventListener("input", refresh);
-    form.addEventListener("reset", () => setTimeout(() => {
-      rchips.forEach((c) => c.setAttribute("aria-pressed", "false"));
-      reasonInput.disabled = true; reasonInput.value = "";
-      refresh();
-    }));
-    tabset(form.querySelector(".ftabs"));
-    refresh();
-
-    /* contact: request journey, a packet hops browser -> api -> inbox; the last hop shows the real response */
-    const hops = [...form.querySelectorAll(".hop")];
-    const packet = form.querySelector(".journey__packet");
-    const lastLabel = hops[2].querySelector(".hop__label");
-    const PHRASE = { 200: "OK", 201: "Created", 400: "Bad Request", 401: "Unauthorized", 403: "Forbidden", 404: "Not Found", 422: "Unprocessable Content", 429: "Too Many Requests", 500: "Internal Server Error", 502: "Bad Gateway", 503: "Service Unavailable" };
-    const hopX = (i) => { const t = packet.parentElement.getBoundingClientRect(), d = hops[i].querySelector(".hop__dot").getBoundingClientRect(); return d.left + d.width / 2 - t.left; };
-    const hopTo = (from, to) => {
-      packet.hidden = false;
-      return packet.animate([{ transform: `translateX(${hopX(from)}px)` }, { transform: `translateX(${hopX(to)}px)` }], { duration: 520, easing: "cubic-bezier(0.65, 0, 0.35, 1)", fill: "forwards" }).finished;
-    };
-    const journey = {
-      start() {
-        hops.forEach((h) => { h.classList.remove("is-lit", "is-ok", "is-error"); });
-        lastLabel.textContent = "inbox";
-        hops[0].classList.add("is-lit");
-        const first = reduced() ? Promise.resolve() : hopTo(0, 1).then(() => hops[1].classList.add("is-lit"));
-        return {
-          async end(ok, code, ms) {
-            await first;
-            if (!reduced()) await hopTo(1, 2);
-            packet.hidden = true;
-            hops[1].classList.add("is-lit");
-            hops[2].classList.add("is-lit", ok ? "is-ok" : "is-error");
-            lastLabel.textContent = code ? `${code} ${PHRASE[code] || ""} · ${ms} ms`.replace("  ", " ") : `Network error · ${ms} ms`;
-          },
-        };
-      },
-    };
-    packet.hidden = true;
   })();
   </script>
 
