@@ -67,7 +67,37 @@
     <section class="section intro" id="intro" aria-labelledby="intro-h">
       <div class="container"><div class="intro__grid">
         <h2 id="intro-h" class="section__head">Intro</h2>
-        <p class="intro__text reveal">Java and data platform engineer with 7+ years modernizing Java systems in financial services and healthcare, including 2+ years leading technical design. I’ve led legacy Java migrations to Spring Boot microservices on Kubernetes, designed Kafka event-driven pipelines, and shipped a production LangGraph RAG agent. I bring HIPAA and PCI DSS compliance, performance engineering, and hands-on leadership of AI-assisted development.</p>
+        <div class="intro__body reveal">
+          <div class="ftabs" role="tablist" aria-label="Intro file">
+            <button class="ftab" type="button" role="tab" id="itab-md" aria-controls="ipane-md" aria-selected="true">README.md</button>
+            <button class="ftab" type="button" role="tab" id="itab-json" aria-controls="ipane-json" aria-selected="false" tabindex="-1">about.json</button>
+          </div>
+          <div class="ipane" role="tabpanel" id="ipane-md" aria-labelledby="itab-md">
+            <p class="intro__text">Java and data platform engineer with 7+ years modernizing Java systems in financial services and healthcare, including 2+ years leading technical design. I’ve led legacy Java migrations to <a class="kp" href="#case-2" data-card="kp-k8s" aria-describedby="kp-k8s-r">Spring Boot microservices on Kubernetes</a>, designed <a class="kp" href="#case-3" data-card="kp-kafka" aria-describedby="kp-kafka-r">Kafka event-driven pipelines</a>, and shipped a <a class="kp" href="#case-1" data-card="kp-rag" aria-describedby="kp-rag-r">production LangGraph RAG agent</a>. I bring <a class="kp" href="#experience" data-role-tab="tab-2" data-card="kp-comp" aria-describedby="kp-comp-r">HIPAA and PCI DSS compliance</a>, performance engineering, and hands-on leadership of AI-assisted development.</p>
+            <div class="kcard" id="kp-k8s" hidden><p id="kp-k8s-r">Releases moved from monthly to weekly · Production incidents reduced ~30%</p><a href="#case-2">See case study</a></div>
+            <div class="kcard" id="kp-kafka" hidden><p id="kp-kafka-r">Replaced batch-based data syncs with near-real-time updates for advisor-facing views</p><a href="#case-3">See case study</a></div>
+            <div class="kcard" id="kp-rag" hidden><p id="kp-rag-r">~85% of tickets routed correctly · ~40% faster triage</p><a href="#case-1">See case study</a></div>
+            <div class="kcard" id="kp-comp" hidden><p id="kp-comp-r">HIPAA: zero findings in internal compliance reviews · PCI DSS: restricted logging and controlled access to sensitive fields</p><a href="#experience" data-role-tab="tab-2">See case study</a></div>
+            <ul class="stats" aria-label="At a glance">
+              <li><strong class="stats__num"><span class="vh">7+</span><span aria-hidden="true" data-count="7" data-suffix="+">7+</span></strong> years</li>
+              <li><strong class="stats__num"><span class="vh">2+</span><span aria-hidden="true" data-count="2" data-suffix="+">2+</span></strong> years leading design</li>
+              <li><strong class="stats__num"><span class="vh">3</span><span aria-hidden="true" data-count="3">3</span></strong> companies</li>
+              <li><strong class="stats__num"><span class="vh">2</span><span aria-hidden="true" data-count="2">2</span></strong> regulated industries</li>
+            </ul>
+          </div>
+          <div class="ipane" role="tabpanel" id="ipane-json" aria-labelledby="itab-json" tabindex="0" hidden>
+<pre class="json"><code><span class="j-p">{</span>
+  <span class="j-k">"name"</span><span class="j-p">:</span> <span class="j-s">"Anamol Khadka"</span><span class="j-p">,</span>
+  <span class="j-k">"title"</span><span class="j-p">:</span> <span class="j-s">"Senior Software Engineer: Java Microservices, Data Platforms, Generative AI"</span><span class="j-p">,</span>
+  <span class="j-k">"location"</span><span class="j-p">:</span> <span class="j-s">"St. Louis, MO"</span><span class="j-p">,</span>
+  <span class="j-k">"years_experience"</span><span class="j-p">:</span> <span class="j-s">"7+"</span><span class="j-p">,</span>
+  <span class="j-k">"years_leading_design"</span><span class="j-p">:</span> <span class="j-s">"2+"</span><span class="j-p">,</span>
+  <span class="j-k">"industries"</span><span class="j-p">: [</span><span class="j-s">"financial services"</span><span class="j-p">,</span> <span class="j-s">"healthcare"</span><span class="j-p">],</span>
+  <span class="j-k">"companies"</span><span class="j-p">: [</span><span class="j-s">"Mastercard"</span><span class="j-p">,</span> <span class="j-s">"Cigna / Evernorth"</span><span class="j-p">,</span> <span class="j-s">"Edward Jones"</span><span class="j-p">],</span>
+  <span class="j-k">"compliance"</span><span class="j-p">: [</span><span class="j-s">"HIPAA"</span><span class="j-p">,</span> <span class="j-s">"PCI DSS"</span><span class="j-p">]</span>
+<span class="j-p">}</span></code></pre>
+          </div>
+        </div>
       </div></div>
     </section>
 
@@ -209,6 +239,20 @@
     <section class="section section--alt" id="skills" aria-labelledby="skills-h">
       <div class="container">
         <h2 id="skills-h" class="section__head">Skills</h2>
+        <div class="sx" data-view="list">
+          <div class="sx__bar" hidden>
+            <label class="sx__grep"><span class="sx__ps" aria-hidden="true">$ grep</span><input class="sx__q" type="search" aria-label="Filter skills" placeholder="kafka" autocomplete="off" spellcheck="false"></label>
+            <button class="tool sx__view" type="button" aria-pressed="true">List view</button>
+          </div>
+          <div class="sx__chips" role="group" aria-label="Filter by category" hidden></div>
+          <p class="vh sx__status" role="status" aria-live="polite"></p>
+          <div class="sx__graph" role="group" aria-label="Skills graph. Arrow keys move between skills, Enter lists where a skill was used." hidden>
+            <svg class="sx__svg" viewBox="0 0 1100 680"><g class="sx__links"></g><g class="sx__cats" aria-hidden="true"></g><g class="sx__nodes"></g></svg>
+            <div class="sx__panel" role="region" aria-labelledby="sx-panel-h" tabindex="-1" hidden>
+              <div class="sx__panel-top"><h3 id="sx-panel-h" class="sx__panel-h"></h3><button class="tool sx__close" type="button" aria-label="Close panel"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+              <ul class="sx__used"></ul>
+            </div>
+          </div>
         <dl class="skills reveal">
           <div><dt>Languages</dt><dd><a class="skill" href="#case-2" data-skill="java">Java (8, 11, 17)</a>, <a class="skill" href="#case-1" data-skill="python">Python</a>, <a class="skill" href="#case-4" data-skill="sql">SQL</a>, TypeScript</dd></div>
           <div><dt>Backend</dt><dd><a class="skill" href="#case-2" data-skill="springboot">Spring Boot</a>, Spring MVC, Spring Data JPA, Spring Security, Hibernate, REST APIs, Microservices, OAuth 2.0</dd></div>
@@ -221,6 +265,7 @@
           <div><dt>Testing</dt><dd>JUnit 5, Mockito, Cucumber, pytest, SonarQube, dbt Tests, Great Expectations</dd></div>
           <div><dt>Compliance</dt><dd>HIPAA, PCI DSS</dd></div>
         </dl>
+        </div>
       </div>
     </section>
 
@@ -260,21 +305,54 @@
             <label for="botcheck">Leave this empty</label>
             <input type="checkbox" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off">
           </div>
-          <div class="field">
-            <label for="f-name">Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <input type="hidden" name="reason" disabled>
+          <p class="req__line"><span class="req__method">POST</span> <span class="req__url">https://api.web3forms.com/submit</span></p>
+          <div class="req__reasons" role="group" aria-label="Reason">
+            <button class="rchip" type="button" aria-pressed="false">Hiring</button>
+            <button class="rchip" type="button" aria-pressed="false">Collaboration</button>
+            <button class="rchip" type="button" aria-pressed="false">Just saying hi</button>
           </div>
-          <div class="field">
-            <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          <div class="ftabs" role="tablist" aria-label="Request format">
+            <button class="ftab" type="button" role="tab" id="rtab-form" aria-controls="rpane-form" aria-selected="true">Form</button>
+            <button class="ftab" type="button" role="tab" id="rtab-curl" aria-controls="rpane-curl" aria-selected="false" tabindex="-1">cURL</button>
+            <button class="ftab" type="button" role="tab" id="rtab-fetch" aria-controls="rpane-fetch" aria-selected="false" tabindex="-1">fetch</button>
           </div>
-          <div class="field">
-            <label for="f-message">Message</label>
-            <textarea id="f-message" name="message" rows="6" required></textarea>
+          <div class="rpane" role="tabpanel" id="rpane-form" aria-labelledby="rtab-form">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" rows="6" required aria-describedby="f-len"></textarea>
+              <p class="req__len" id="f-len">Content-Length: 0</p>
+            </div>
+            <pre class="json req__json" aria-label="JSON body preview"><code></code></pre>
+            <div class="form__foot">
+              <button class="btn btn--primary" type="submit">Send</button>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </div>
           </div>
-          <div class="form__foot">
-            <button class="btn btn--primary" type="submit">Send</button>
-            <p class="form__status" role="status" aria-live="polite"></p>
+          <div class="rpane" role="tabpanel" id="rpane-curl" aria-labelledby="rtab-curl" hidden>
+            <div class="code"><pre tabindex="0" aria-label="cURL request"><code></code></pre><span class="code__copy"><button class="copy copy--text" type="button" data-copy="">Copy</button><span class="copy__status" role="status" aria-live="polite"></span></span></div>
+          </div>
+          <div class="rpane" role="tabpanel" id="rpane-fetch" aria-labelledby="rtab-fetch" hidden>
+            <div class="code"><pre tabindex="0" aria-label="fetch request"><code></code></pre><span class="code__copy"><button class="copy copy--text" type="button" data-copy="">Copy</button><span class="copy__status" role="status" aria-live="polite"></span></span></div>
+          </div>
+          <div class="journey">
+            <span class="figure journey__fig" data-figure="relay"></span>
+            <div class="journey__track">
+              <ol class="journey__hops" aria-label="Request journey">
+                <li class="hop"><span class="hop__dot" aria-hidden="true"></span><span class="hop__label">browser</span></li>
+                <li class="hop"><span class="hop__dot" aria-hidden="true"></span><span class="hop__label">api.<wbr>web3forms.com</span></li>
+                <li class="hop"><span class="hop__dot" aria-hidden="true"></span><span class="hop__label">inbox</span></li>
+              </ol>
+              <span class="journey__packet" aria-hidden="true"></span>
+            </div>
           </div>
         </form>
       </div>
@@ -663,17 +741,439 @@
       if (form.botcheck.checked) return;
       button.disabled = true;
       say("Sending…", "pending");
+      const trip = journey.start();
+      const t0 = performance.now();
+      let res = null;
       try {
-        const res = await fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
+        res = await fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
         const data = await res.json().catch(() => ({}));
-        if (res.ok && data.success) { form.reset(); say("Thanks, your message was sent.", "success"); }
-        else say(data.message ? `Not sent: ${data.message}` : "Not sent. Please try again or use the email link.", "error");
+        const ms = Math.round(performance.now() - t0);
+        if (res.ok && data.success) { form.reset(); say("Thanks, your message was sent.", "success"); trip.end(true, res.status, ms); }
+        else { say(data.message ? `Not sent: ${data.message}` : "Not sent. Please try again or use the email link.", "error"); trip.end(false, res.status, ms); }
       } catch {
         say("Not sent: network error. Please try again or use the email link.", "error");
+        trip.end(false, 0, Math.round(performance.now() - t0));
       } finally {
         button.disabled = false;
       }
     });
+
+    /* shared: editor-style tabs with arrow keys; onShow runs for the newly shown panel */
+    const tabset = (list, onShow) => {
+      const ts = [...list.querySelectorAll("[role=tab]")];
+      const pick = (tab, focus) => {
+        ts.forEach((t) => {
+          const on = t === tab;
+          t.setAttribute("aria-selected", String(on)); t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+        });
+        const panel = document.getElementById(tab.getAttribute("aria-controls"));
+        if (!reduced()) panel.animate([{ transform: "translateX(24px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260, easing: "cubic-bezier(0.16, 1, 0.3, 1)" });
+        if (focus) tab.focus();
+        onShow?.(panel);
+      };
+      ts.forEach((t) => t.addEventListener("click", () => pick(t)));
+      list.addEventListener("keydown", (e) => {
+        const i = ts.indexOf(document.activeElement);
+        const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: ts.length - 1 }[e.key];
+        if (i < 0 || next === undefined) return;
+        e.preventDefault();
+        pick(ts[(next + ts.length) % ts.length], true);
+      });
+    };
+    const jumpTo = (el) => el.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "start" });
+
+    /* intro: file tabs */
+    tabset(document.querySelector(".intro .ftabs"));
+
+    /* intro: words go from muted to full color with scroll */
+    const itext = document.querySelector(".intro__text");
+    if (!reduced()) {
+      const walker = document.createTreeWalker(itext, NodeFilter.SHOW_TEXT);
+      const texts = []; while (walker.nextNode()) texts.push(walker.currentNode);
+      texts.forEach((n) => {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach((part) => {
+          if (!part) return;
+          frag.append(/\s/.test(part) ? part : Object.assign(document.createElement("span"), { className: "w", textContent: part }));
+        });
+        n.replaceWith(frag);
+      });
+      const words = [...itext.querySelectorAll(".w")];
+      let lit = -1, wTick = false;
+      const paintWords = () => {
+        wTick = false;
+        const r = itext.getBoundingClientRect();
+        const k = Math.max(0, Math.min(1, (innerHeight * 0.9 - r.top) / (r.height + innerHeight * 0.4)));
+        const n = Math.round(k * words.length);
+        if (n === lit) return;
+        lit = n;
+        words.forEach((w, i) => w.classList.toggle("is-lit", i < n));
+      };
+      itext.classList.add("is-scrub");
+      addEventListener("scroll", () => { if (!wTick) { wTick = true; requestAnimationFrame(paintWords); } }, { passive: true });
+      addEventListener("resize", paintWords);
+      paintWords();
+    }
+
+    /* intro: key phrases link to their case study; hover/focus shows the result card, a first tap on touch opens it */
+    const ibody = document.querySelector(".intro__body");
+    const kps = [...document.querySelectorAll(".kp")];
+    let openKp = null, kpTimer = 0;
+    const cardOf = (b) => document.getElementById(b.dataset.card);
+    const placeCard = (b) => {
+      const card = cardOf(b), box = ibody.getBoundingClientRect(), r = b.getClientRects();
+      const last = r[r.length - 1];
+      card.style.top = last.bottom - box.top + 8 + "px";
+      card.style.left = Math.max(0, Math.min(last.left - box.left, box.width - card.offsetWidth)) + "px";
+    };
+    const showKp = (b) => {
+      clearTimeout(kpTimer);
+      if (openKp && openKp !== b) hideKp(openKp);
+      openKp = b; cardOf(b).hidden = false; b.classList.add("is-open"); placeCard(b);
+    };
+    const hideKp = (b) => { cardOf(b).hidden = true; b.classList.remove("is-open"); if (openKp === b) openKp = null; };
+    const hideSoon = (b) => { clearTimeout(kpTimer); kpTimer = setTimeout(() => hideKp(b), 160); };
+    kps.forEach((b) => {
+      const card = cardOf(b);
+      b.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") showKp(b); });
+      b.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") hideSoon(b); });
+      card.addEventListener("pointerenter", () => clearTimeout(kpTimer));
+      card.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") hideSoon(b); });
+      b.addEventListener("focus", () => showKp(b));
+      b.addEventListener("blur", (e) => { if (!card.contains(e.relatedTarget)) hideSoon(b); });
+      card.addEventListener("focusout", (e) => { if (!card.contains(e.relatedTarget) && e.relatedTarget !== b) hideSoon(b); });
+      b.addEventListener("pointerdown", () => { b.wasOpen = openKp === b; });
+      b.addEventListener("click", (e) => {
+        if (e.pointerType && e.pointerType !== "mouse" && !b.wasOpen) { e.preventDefault(); e.stopImmediatePropagation(); showKp(b); }
+      });
+      card.addEventListener("keydown", (e) => { if (e.key === "Escape") { b.focus(); hideKp(b); } });
+      b.addEventListener("keydown", (e) => { if (e.key === "Escape") hideKp(b); });
+    });
+    document.addEventListener("pointerdown", (e) => { if (openKp && !e.target.closest(".kp, .kcard")) hideKp(openKp); });
+    addEventListener("resize", () => openKp && placeCard(openKp));
+    document.querySelectorAll("[data-role-tab]").forEach((a) => a.addEventListener("click", () => document.getElementById(a.dataset.roleTab).click()));
+
+    /* skills explorer: graph built from the list, gLinks from each case study's stack */
+    const sx = document.querySelector(".sx");
+    const dl = sx.querySelector(".skills");
+    const svg = sx.querySelector(".sx__svg");
+    const NS = "http://www.w3.org/2000/svg";
+    const W = 1100, H = 680;
+    const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    const cats = [...dl.children].map((row) => ({ row, name: row.querySelector("dt").textContent }));
+    const gNodes = [], gLinks = [], byId = new Map(), byLabel = new Map();
+    cats.forEach((c, ci) => {
+      const ang = (ci / cats.length) * Math.PI * 2 - Math.PI / 2;
+      c.ax = W / 2 + Math.cos(ang) * 420; c.ay = H / 2 + Math.sin(ang) * 250;
+      const anchors = new Map([...c.row.querySelectorAll("[data-skill]")].map((a) => [a.textContent, a.dataset.skill]));
+      c.row.querySelector("dd").textContent.split(/,\s*(?![^()]*\))/).forEach((label) => {
+        const n = { id: anchors.get(label) || slug(label), label, kind: "skill", cat: c, r: 5, x: c.ax + (Math.random() - 0.5) * 60, y: c.ay + (Math.random() - 0.5) * 60, vx: 0, vy: 0, used: [] };
+        gNodes.push(n); byId.set(n.id, n); byLabel.set(label, n);
+      });
+    });
+    const hubs = [];
+    document.querySelectorAll(".spread").forEach((sp, i) => {
+      const h = sp.querySelector("h3");
+      const n = { id: h.id, label: h.textContent, num: sp.querySelector(".spread__index").textContent, kind: "case", r: 15, target: h.id };
+      hubs.push(n);
+      sp.dataset.stack.split(" ").forEach((k) => byId.get(k) && gLinks.push({ a: n, b: byId.get(k) }));
+    });
+    const roleSkills = {
+      "tab-1": ["Spring Data JPA", "Hibernate", "Apigee", "TypeScript", "JProfiler", "Java Flight Recorder", "Dynatrace", "GitHub Copilot", "Claude Code", "REST APIs", "Microservices"],
+      "tab-2": ["Java (8, 11, 17)", "Spring Boot", "Snowflake", "Oracle", "Apache Airflow", "HIPAA", "JUnit 5", "Mockito", "Cucumber", "pytest"],
+      "tab-3": ["Java (8, 11, 17)", "Spring MVC", "JMS", "PCI DSS"],
+    };
+    document.querySelectorAll(".commit").forEach((t) => {
+      const n = { id: t.id, label: t.querySelector(".commit__msg").textContent, kind: "role", r: 12, target: t.id };
+      hubs.push(n);
+      roleSkills[t.id].forEach((l) => byLabel.get(l) && gLinks.push({ a: n, b: byLabel.get(l), role: true }));
+    });
+    hubs.forEach((n, i) => {
+      // case studies on one row, roles staggered below them
+      const role = n.kind === "role", k = role ? i - 4 : i;
+      const hx = role ? 385 + k * 170 : 300 + k * 170, hy = role ? H / 2 + 125 : H / 2 - 55 + (k % 2) * 30;
+      Object.assign(n, { hx, hy, x: hx, y: hy, vx: 0, vy: 0, used: [] });
+      gNodes.push(n);
+    });
+    gLinks.forEach((l) => { l.b.used.push(l.a); l.a.used.push(l.b); });
+    const skillNodes = gNodes.filter((n) => n.kind === "skill");
+
+    const mk = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); parent?.append(e); return e; };
+    gLinks.forEach((l) => { l.el = mk("line", { class: "l" + (l.role ? " l--role" : "") }, svg.querySelector(".sx__links")); });
+    cats.forEach((c) => { c.el = mk("text", { class: "sx__cat", "text-anchor": "middle" }, svg.querySelector(".sx__cats")); c.el.textContent = c.name; });
+    gNodes.forEach((n) => {
+      n.el = mk("g", { class: "n n--" + n.kind, tabindex: "-1", role: "button" }, svg.querySelector(".sx__nodes"));
+      const where = n.used.length ? `, linked to ${n.used.length}` : "";
+      n.el.setAttribute("aria-label", n.kind === "skill" ? `${n.label} (${n.cat.name})${where}` : `${n.label}${where} skills`);
+      const b = mk("g", { class: "n__b" }, n.el);
+      mk("circle", { r: n.r }, b);
+      if (n.num) mk("text", { class: "n__num", dy: "0.35em", "text-anchor": "middle" }, b).textContent = n.num;
+      const t = mk("text", { y: n.r + 13, "text-anchor": "middle" }, b);
+      // hub titles split over two lines so they stay narrow
+      const words = n.label.split(" "), half = n.kind === "skill" ? words.length : Math.ceil(words.length / 2);
+      [words.slice(0, half), words.slice(half)].filter((w) => w.length).forEach((w, i) => { mk("tspan", { x: 0, dy: i ? "1.15em" : 0 }, t).textContent = w.join(" "); });
+    });
+
+    let alpha = 0, raf = 0, drag = null, started = false;
+    const visibleNode = (n) => !n.out;
+    const step = () => {
+      const vis = gNodes.filter(visibleNode);
+      for (let i = 0; i < vis.length; i++) for (let j = i + 1; j < vis.length; j++) {
+        const a = vis[i], b = vis[j];
+        // labels are wide, so horizontal gaps count half: nodes spread sideways more than up and down
+        let dx = b.x - a.x, dy = b.y - a.y, d2 = (dx * dx) / 4 + dy * dy || 0.01;
+        if (d2 > 22500) continue;
+        const f = (a.kind === "skill" && b.kind === "skill" ? 700 : 2200) / d2, d = Math.sqrt(d2);
+        dx = (dx / d) * f; dy = (dy / d) * f;
+        a.vx -= dx; a.vy -= dy; b.vx += dx; b.vy += dy;
+      }
+      gLinks.forEach(({ a, b }) => {
+        if (a.out || b.out) return;
+        const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, f = (d - 110) * 0.004;
+        a.vx += (dx / d) * f; a.vy += (dy / d) * f; b.vx -= (dx / d) * f; b.vy -= (dy / d) * f;
+      });
+      vis.forEach((n) => {
+        if (n.kind === "skill") { n.vx += (n.cat.ax - n.x) * 0.012; n.vy += (n.cat.ay - n.y) * 0.012; }
+        else { n.vx += (n.hx - n.x) * 0.12; n.vy += (n.hy - n.y) * 0.12; }
+        if (n === drag?.n) { n.vx = n.vy = 0; return; }
+        n.vx *= 0.82; n.vy *= 0.82;
+        n.x = Math.max(70, Math.min(W - 70, n.x + n.vx * alpha * 4));
+        n.y = Math.max(24, Math.min(H - 30, n.y + n.vy * alpha * 4));
+      });
+      alpha *= 0.985;
+    };
+    const draw = () => {
+      gNodes.forEach((n) => n.el.setAttribute("transform", `translate(${n.x.toFixed(1)} ${n.y.toFixed(1)})`));
+      gLinks.forEach((l) => { l.el.setAttribute("x1", l.a.x); l.el.setAttribute("y1", l.a.y); l.el.setAttribute("x2", l.b.x); l.el.setAttribute("y2", l.b.y); });
+      cats.forEach((c) => {
+        const ns = skillNodes.filter((n) => n.cat === c && !n.out);
+        if (!ns.length) return;
+        c.el.setAttribute("x", (ns.reduce((s, n) => s + n.x, 0) / ns.length).toFixed(1));
+        c.el.setAttribute("y", (Math.min(...ns.map((n) => n.y)) - 14).toFixed(1));
+      });
+    };
+    const loop = () => { step(); draw(); raf = alpha > 0.02 || drag ? requestAnimationFrame(loop) : 0; };
+    const heat = (a = 1) => {
+      alpha = Math.max(alpha, a);
+      if (reduced()) { for (let i = 0; i < 400 && alpha > 0.02; i++) step(); draw(); return; }
+      if (!raf) raf = requestAnimationFrame(loop);
+    };
+
+    /* highlight: a node lights its gLinks and neighbours, dims the rest */
+    const lightUp = (n) => {
+      svg.classList.toggle("is-focus", !!n);
+      gNodes.forEach((m) => m.el.classList.toggle("is-lit", !!n && (m === n || n.used.includes(m))));
+      gLinks.forEach((l) => l.el.classList.toggle("is-lit", !!n && (l.a === n || l.b === n)));
+    };
+
+    /* panel: where a skill (or a case's skills) was used */
+    const panel = sx.querySelector(".sx__panel");
+    const usedList = panel.querySelector(".sx__used");
+    const goTo = (hub) => {
+      if (hub.kind === "role") { document.getElementById(hub.target).click(); jumpTo(document.getElementById("experience")); }
+      else jumpTo(document.getElementById(hub.target).closest(".spread"));
+    };
+    const openPanel = (n, focus) => {
+      panel.querySelector(".sx__panel-h").textContent = n.kind === "skill" ? `${n.label}: used in` : n.label;
+      usedList.replaceChildren(...(n.used.length ? n.used : [null]).map((u) => {
+        const li = document.createElement("li");
+        if (!u) li.textContent = "Not named in a case study or role.";
+        else if (u.kind === "skill") li.textContent = u.label;
+        else {
+          const a = Object.assign(document.createElement("a"), { href: "#" + (u.kind === "role" ? "experience" : u.target), textContent: u.label });
+          a.addEventListener("click", (e) => { e.preventDefault(); goTo(u); });
+          li.append(a);
+        }
+        return li;
+      }));
+      if (n.kind !== "skill") {
+        const li = document.createElement("li");
+        const a = Object.assign(document.createElement("a"), { href: "#" + (n.kind === "role" ? "experience" : n.target), textContent: n.kind === "role" ? "See the role" : "See case study" });
+        a.addEventListener("click", (e) => { e.preventDefault(); goTo(n); });
+        li.append(a); usedList.prepend(li);
+      }
+      panel.hidden = false;
+      panel.lastNode = n;
+      if (focus) panel.focus();
+    };
+    panel.querySelector(".sx__close").addEventListener("click", () => { panel.hidden = true; panel.lastNode?.el.focus(); });
+    panel.addEventListener("keydown", (e) => { if (e.key === "Escape") { panel.hidden = true; panel.lastNode?.el.focus(); } });
+
+    /* gNodes: hover, focus, drag, click, arrow keys (one tab stop, roving) */
+    const toSvg = (e) => { const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse()); return p; };
+    let roving = null;
+    const rove = (n) => { if (roving) roving.el.tabIndex = -1; roving = n; if (n) n.el.tabIndex = 0; };
+    gNodes.forEach((n) => {
+      n.el.addEventListener("pointerenter", () => drag || lightUp(n));
+      n.el.addEventListener("pointerleave", () => drag || lightUp(null));
+      n.el.addEventListener("focus", () => { rove(n); lightUp(n); });
+      n.el.addEventListener("blur", () => lightUp(null));
+      n.el.addEventListener("pointerdown", (e) => {
+        n.el.setPointerCapture(e.pointerId);
+        const p = toSvg(e);
+        drag = { n, dx: n.x - p.x, dy: n.y - p.y, sx: e.clientX, sy: e.clientY, moved: false };
+        lightUp(n);
+      });
+      n.el.addEventListener("pointermove", (e) => {
+        if (drag?.n !== n) return;
+        if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 4) drag.moved = true;
+        if (!drag.moved) return;
+        const p = toSvg(e);
+        n.x = Math.max(70, Math.min(W - 70, p.x + drag.dx)); n.y = Math.max(24, Math.min(H - 30, p.y + drag.dy));
+        if (reduced()) draw(); else heat(0.6);
+      });
+      const end = () => {
+        if (drag?.n !== n) return;
+        const clicked = !drag.moved;
+        drag = null;
+        clicked ? openPanel(n) : heat(0.5);
+      };
+      n.el.addEventListener("pointerup", end);
+      n.el.addEventListener("pointercancel", end);
+      n.el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPanel(n, true); return; }
+        const order = gNodes.filter((m) => !m.out);
+        const i = order.indexOf(n);
+        const next = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: order.length - 1 }[e.key];
+        if (next === undefined) return;
+        e.preventDefault();
+        order[(next + order.length) % order.length].el.focus();
+      });
+    });
+
+    /* filters: category chips and the grep box; both also apply to the list view */
+    const chipBox = sx.querySelector(".sx__chips");
+    const sxStatus = sx.querySelector(".sx__status");
+    const q = sx.querySelector(".sx__q");
+    const activeCats = new Set();
+    cats.forEach((c) => {
+      const b = Object.assign(document.createElement("button"), { type: "button", className: "chip sx__chip", textContent: c.name });
+      b.setAttribute("aria-pressed", "false");
+      b.addEventListener("click", () => {
+        activeCats.has(c) ? activeCats.delete(c) : activeCats.add(c);
+        b.setAttribute("aria-pressed", String(activeCats.has(c)));
+        applyFilters();
+      });
+      chipBox.append(b);
+    });
+    const applyFilters = () => {
+      const term = q.value.trim().toLowerCase();
+      let hits = 0;
+      skillNodes.forEach((n) => {
+        const out = activeCats.size > 0 && !activeCats.has(n.cat);
+        const match = term !== "" && n.label.toLowerCase().includes(term);
+        if (n.out && !out) { n.x = n.cat.ax; n.y = n.cat.ay; }
+        n.out = out;
+        n.el.classList.toggle("is-out", out);
+        n.el.classList.toggle("is-match", match && !out);
+        n.el.classList.toggle("is-miss", term !== "" && !match);
+        if (match && !out) hits++;
+      });
+      if (roving?.out) rove(gNodes.find((m) => !m.out));
+      cats.forEach((c) => {
+        const out = activeCats.size > 0 && !activeCats.has(c);
+        c.el.classList.toggle("is-out", out);
+        c.row.hidden = out || (term !== "" && !skillNodes.some((n) => n.cat === c && n.label.toLowerCase().includes(term)));
+      });
+      gLinks.forEach((l) => l.el.classList.toggle("is-out", l.a.out || l.b.out));
+      sxStatus.textContent = term ? `${hits} skill${hits === 1 ? "" : "s"} match “${q.value.trim()}”` : activeCats.size ? `Showing ${[...activeCats].map((c) => c.name).join(", ")}` : "Showing all skills";
+      if (started) heat(0.7);
+    };
+    q.addEventListener("input", applyFilters);
+
+    /* view toggle: list is the default on small screens and with reduced motion */
+    const viewBtn = sx.querySelector(".sx__view");
+    const graphBox = sx.querySelector(".sx__graph");
+    const setView = (graph) => {
+      sx.dataset.view = graph ? "graph" : "list";
+      viewBtn.setAttribute("aria-pressed", String(!graph));
+      graphBox.hidden = !graph; dl.hidden = graph;
+      dl.classList.add("is-in");
+      if (graph && !started) { started = true; heat(1); }
+    };
+    viewBtn.addEventListener("click", () => setView(sx.dataset.view === "list"));
+    sx.querySelector(".sx__bar").hidden = false; chipBox.hidden = false;
+    rove(skillNodes[0]);
+    draw();
+    const wantGraph = !reduced() && !matchMedia("(max-width: 48rem)").matches;
+    if (wantGraph && "IntersectionObserver" in window) {
+      sx.dataset.view = "graph"; viewBtn.setAttribute("aria-pressed", "false"); graphBox.hidden = false; dl.hidden = true;
+      const go = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { go.disconnect(); setView(sx.dataset.view === "graph"); } }, { threshold: 0.2 });
+      go.observe(graphBox);
+    } else setView(false);
+
+    /* contact: reason chips, live JSON / cURL / fetch, Content-Length */
+    const reasonInput = form.elements.reason;
+    const rchips = [...form.querySelectorAll(".rchip")];
+    const msg = form.elements.message;
+    const lenEl = form.querySelector(".req__len");
+    const jsonCode = form.querySelector(".req__json code");
+    const curlPane = document.getElementById("rpane-curl"), fetchPane = document.getElementById("rpane-fetch");
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    const fields = () => {
+      const f = { name: form.elements.name.value, email: form.elements.email.value, message: msg.value };
+      if (!reasonInput.disabled) f.reason = reasonInput.value;
+      return f;
+    };
+    const sq = (s) => "'" + s.replace(/'/g, "'\\''") + "'";
+    const refresh = () => {
+      const f = fields();
+      lenEl.textContent = "Content-Length: " + msg.value.length;
+      const rows = Object.entries(f).map(([k, v]) => `  <span class="j-k">${esc(JSON.stringify(k))}</span><span class="j-p">:</span> <span class="j-s">${esc(JSON.stringify(v))}</span>`);
+      jsonCode.innerHTML = `<span class="j-p">{</span>\n${rows.join('<span class="j-p">,</span>\n')}\n<span class="j-p">}</span>`;
+      const all = { access_key: form.elements.access_key.value, subject: form.elements.subject.value, ...f };
+      const curl = ["curl -X POST " + form.action + " \\", '  -H "Accept: application/json" \\']
+        .concat(Object.entries(all).map(([k, v], i, a) => `  --form-string ${sq(k + "=" + v)}` + (i < a.length - 1 ? " \\" : ""))).join("\n");
+      const fetchCode = ["const body = new FormData();"]
+        .concat(Object.entries(all).map(([k, v]) => `body.append(${JSON.stringify(k)}, ${JSON.stringify(v)});`))
+        .concat([`const res = await fetch(${JSON.stringify(form.action)}, {`, '  method: "POST",', '  headers: { Accept: "application/json" },', "  body,", "});", "console.log(res.status, await res.json());"]).join("\n");
+      [[curlPane, curl], [fetchPane, fetchCode]].forEach(([p, code]) => { p.querySelector("code").textContent = code; p.querySelector(".copy").dataset.copy = code; });
+    };
+    rchips.forEach((b) => b.addEventListener("click", () => {
+      const on = b.getAttribute("aria-pressed") !== "true";
+      rchips.forEach((c) => c.setAttribute("aria-pressed", String(c === b && on)));
+      reasonInput.disabled = !on; reasonInput.value = on ? b.textContent : "";
+      refresh();
+    }));
+    form.addEventListener("input", refresh);
+    form.addEventListener("reset", () => setTimeout(() => {
+      rchips.forEach((c) => c.setAttribute("aria-pressed", "false"));
+      reasonInput.disabled = true; reasonInput.value = "";
+      refresh();
+    }));
+    tabset(form.querySelector(".ftabs"));
+    refresh();
+
+    /* contact: request journey, a packet hops browser -> api -> inbox; the last hop shows the real response */
+    const hops = [...form.querySelectorAll(".hop")];
+    const packet = form.querySelector(".journey__packet");
+    const lastLabel = hops[2].querySelector(".hop__label");
+    const PHRASE = { 200: "OK", 201: "Created", 400: "Bad Request", 401: "Unauthorized", 403: "Forbidden", 404: "Not Found", 422: "Unprocessable Content", 429: "Too Many Requests", 500: "Internal Server Error", 502: "Bad Gateway", 503: "Service Unavailable" };
+    const hopX = (i) => { const t = packet.parentElement.getBoundingClientRect(), d = hops[i].querySelector(".hop__dot").getBoundingClientRect(); return d.left + d.width / 2 - t.left; };
+    const hopTo = (from, to) => {
+      packet.hidden = false;
+      return packet.animate([{ transform: `translateX(${hopX(from)}px)` }, { transform: `translateX(${hopX(to)}px)` }], { duration: 520, easing: "cubic-bezier(0.65, 0, 0.35, 1)", fill: "forwards" }).finished;
+    };
+    const journey = {
+      start() {
+        hops.forEach((h) => { h.classList.remove("is-lit", "is-ok", "is-error"); });
+        lastLabel.textContent = "inbox";
+        hops[0].classList.add("is-lit");
+        const first = reduced() ? Promise.resolve() : hopTo(0, 1).then(() => hops[1].classList.add("is-lit"));
+        return {
+          async end(ok, code, ms) {
+            await first;
+            if (!reduced()) await hopTo(1, 2);
+            packet.hidden = true;
+            hops[1].classList.add("is-lit");
+            hops[2].classList.add("is-lit", ok ? "is-ok" : "is-error");
+            lastLabel.textContent = code ? `${code} ${PHRASE[code] || ""} · ${ms} ms`.replace("  ", " ") : `Network error · ${ms} ms`;
+          },
+        };
+      },
+    };
+    packet.hidden = true;
   })();
   </script>
 
